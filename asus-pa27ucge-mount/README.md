@@ -8,6 +8,7 @@ This two-piece print fits over the top of the factory PA27UCGE stand pillar. It 
 | --- | --- |
 | [PA27UCGE-140mm-5-loops-pole-socket.stl](PA27UCGE-140mm-5-loops-pole-socket.stl) | Slip-on collar with upright hub holders, strap loops, and pole socket |
 | [PA27UCGE-180mm-webcam-pole-clean-hole.stl](PA27UCGE-180mm-webcam-pole-clean-hole.stl) | Removable pole with a round webcam screw hole and side access |
+| [PA27UCGE-180mm-webcam-pole-90deg-50mm.stl](PA27UCGE-180mm-webcam-pole-90deg-50mm.stl) | Removable pole with a 90° bend and direct screw access from below |
 
 ## Collar
 
@@ -24,9 +25,15 @@ This two-piece print fits over the top of the factory PA27UCGE stand pillar. It 
 - The closed rim keeps the screw from sliding sideways while the webcam is attached. A push-on retaining washer above the hole can keep the screw captive when the webcam is removed.
 - The final pole replaces the original open-ended screw slot and repairs overlapping faces around the first round-hole revision.
 
+## Bent webcam pole
+
+- The alternative keeps the 180 mm height, 18 × 18 mm upright, and 16 × 16 × 20 mm socket tenon. The arm extends horizontally 50 mm beyond the side of the upright.
+- The Ø6.7 mm clearance hole is 50 mm from the upright centerline and passes through a 10 mm-thick mounting tab. Insert the same 1/4″-20 screw from underneath with the threads pointing up. The open underside gives direct access to the screw head.
+- The [Bambu Lab A1 project](PA27UCGE-A1.3mf) includes the bent pole on plate 3, laid on its side.
+
 ## Verification
 
-Bambu Studio imported each final STL as one watertight part. The target printer is the Bambu Lab A1. The corrected pole’s sliced preview and the final assembly’s physical fit have yet to be verified.
+Bambu Studio imported each final STL as one watertight part. The target printer is the Bambu Lab A1. Bambu Studio sliced the bent pole on plate 3. The final assembly’s physical fit has yet to be verified.
 
 ## Sources and attribution
 
