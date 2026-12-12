@@ -1,4 +1,4 @@
-.PHONY: help codex-commit claude-commit install-skills
+.PHONY: help codex-commit claude-commit install-skills lego-set
 
 .DEFAULT_GOAL := help
 
@@ -11,6 +11,16 @@ help:
 	@echo "  codex-commit          Commit staged changes with Codex, and optionally push"
 	@echo "  claude-commit         Commit staged changes with Claude, and optionally push"
 	@echo "  install-skills        Link repository skills for Codex and Claude Code"
+	@echo "  lego-set SET_ID=11206 Create or locate a set directory under lego/"
+
+export SET_ID
+
+lego-set:
+	@case "$$SET_ID" in \
+		''|*[!0-9]*) echo "Usage: make lego-set SET_ID=11206" >&2; exit 2 ;; \
+	esac
+	@mkdir -p "lego/$$SET_ID"
+	@printf '%s\n' "lego/$$SET_ID"
 
 install-skills:
 	@bash shared/utilities/install-skills.sh "$(CODEX_SKILLS_DIR)" "$(CLAUDE_SKILLS_DIR)"
