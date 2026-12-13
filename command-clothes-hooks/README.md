@@ -9,9 +9,11 @@ Cztery jednoczęściowe haczyki na pojedyncze paski wymienne do haczyków. Mater
 | M 17021 | ok. 19 × 70 mm | 23 × 58 mm | 29 mm | [STL](command-hook-medium.stl) |
 | L 17023 | ok. 19 × 92 mm | 23 × 79 mm | 31 mm | [STL](command-hook-large.stl) |
 
-[Podgląd profili](profile-preview.svg) · [Generator Python](generate.py)
+[Projekt Bambu Lab A1](command-hooks-A1.3mf) · [Podgląd profili](profile-preview.svg) · [Generator Python](generate.py)
 
 ## Druk i montaż
+
+Płyta 1 zawiera cztery rozmiary. Płyty 2–5 zawierają po jednym haczyku w kolejności Mini, S, M i L. Projekt ma ustawione 4 obrysy na wszystkich płytach.
 
 - W Bambu Studio zostaw modele na boku, tak jak w plikach. Zalecane PETG, dysza 0,4 mm, warstwa 0,2 mm, 4 obrysy, bez podpór.
 - Przyłóż pasek do płaskiego tyłu płytki przed odklejeniem folii. Języczek skieruj w dół i zostaw go dostępnego poniżej płytki. Montuj według instrukcji na opakowaniu swojego paska.
