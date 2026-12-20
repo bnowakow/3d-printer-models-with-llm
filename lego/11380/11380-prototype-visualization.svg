@@ -1,0 +1,40 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1100" height="650" viewBox="0 0 1100 650">
+<rect width="1100" height="650" fill="#101827"/>
+<style>text{font-family:Arial,sans-serif;fill:#edf3fa}.title{font-size:30px;font-weight:bold}.label{font-size:17px}.small{font-size:14px;fill:#b8c5d5}.dim{font-size:15px;fill:#7ed4f3}.stand{fill:#4ab8d8;stroke:#8ce5f8;stroke-width:2}.line{stroke:#aec5d6;stroke-width:2;fill:none}.dimension{stroke:#7ed4f3;stroke-width:1.6;fill:none;marker-start:url(#a);marker-end:url(#a)}</style>
+<defs><marker id="a" markerWidth="7" markerHeight="7" refX="3.5" refY="3.5" orient="auto-start-reverse"><path d="M7 0 0 3.5 7 7" fill="none" stroke="#7ed4f3"/></marker></defs>
+<text x="45" y="54" class="title">LEGO 11380 — axle-support concept</text>
+<text x="45" y="83" class="small">Layout prototype • blue: printed supports • grey: reference bicycle geometry</text>
+<text x="45" y="124" class="label">SIDE VIEW</text>
+<g transform="translate(0,55)">
+<line x1="60" y1="365" x2="730" y2="365" stroke="#657487" stroke-width="3"/>
+<circle cx="225" cy="226" r="132.55" class="line" stroke-width="10"/><circle cx="621" cy="226" r="132.55" class="line" stroke-width="10"/>
+<circle cx="225" cy="226" r="5" fill="#d5e0e9"/><circle cx="621" cy="226" r="5" fill="#d5e0e9"/>
+<path d="M225 226 L395 290 L500 145 L621 226 M395 290 L351 164 L500 145 M351 164 L460 164 M621 226 L580 129" stroke="#e96066" stroke-width="9" fill="none" stroke-linecap="round" stroke-linejoin="round"/>
+<circle cx="395" cy="290" r="27" stroke="#a9b5c3" stroke-width="5" fill="none"/><path d="M395 290 l28 35 m-28-35 l-28-35" stroke="#bbc8d3" stroke-width="5"/>
+<g class="stand"><path d="M200 225 h50 v13 h-10 v119 h30 v8 h-90 v-8 h30 V238 h-10z"/><path d="M596 225 h50 v13 h-10 v119 h30 v8 h-90 v-8 h30 V238 h-10z"/><path d="M270 357 H576 V365 H270z"/></g>
+<line x1="225" y1="50" x2="621" y2="50" class="dimension"/><line x1="225" y1="58" x2="225" y2="85" stroke="#7ed4f3"/><line x1="621" y1="58" x2="621" y2="85" stroke="#7ed4f3"/>
+<text x="367" y="43" class="dim">360 mm wheelbase</text>
+<line x1="695" y1="94" x2="695" y2="359" class="dimension"/><text x="704" y="228" class="dim">241 mm tire</text>
+<text x="283" y="353" class="small">longitudinal ties (joint design pending)</text>
+<text x="63" y="391" class="dim">~6.5 mm tire clearance</text>
+</g>
+<text x="800" y="124" class="label">FRONT / REAR VIEW</text>
+<line x1="790" y1="420" x2="1050" y2="420" stroke="#657487" stroke-width="3"/>
+<rect x="908" y="148" width="13" height="265" rx="6" fill="none" stroke="#b5c4d2" stroke-width="3"/>
+<path d="M860 275 h28 v138 h35 v8 h-100 v-8 h37z M940 275 h28 v138 h35 v8 h-100 v-8 h37z" class="stand"/>
+<line x1="874" y1="244" x2="954" y2="244" class="dimension"/><text x="850" y="233" class="dim">44 mm between support centers</text>
+<text x="813" y="472" class="small">Two open saddles flank each wheel.</text>
+<text x="45" y="536" class="label">Fit checks before printing</text>
+<text x="45" y="569" class="small">Axle / fork contact shape, lateral spacing, pedal sweep and mechanical joints are unverified.</text>
+<text x="45" y="600" class="small">Diagram is schematic; the red frame is only a reference silhouette, not a measured LEGO reconstruction.</text>
+<g font-family="Arial,sans-serif" font-size="15" font-weight="bold" text-anchor="middle">
+<circle cx="225" cy="281" r="17" fill="#ffb84d"/><text x="225" y="286" fill="#101827">1</text>
+<circle cx="621" cy="281" r="17" fill="#ffb84d"/><text x="621" y="286" fill="#101827">1</text>
+<circle cx="875" cy="330" r="17" fill="#ffb84d"/><text x="875" y="335" fill="#101827">2</text>
+<circle cx="1000" cy="330" r="17" fill="#ffb84d"/><text x="1000" y="335" fill="#101827">2</text>
+<circle cx="438" cy="363" r="17" fill="#ffb84d"/><text x="438" y="368" fill="#101827">3</text>
+<circle cx="392" cy="345" r="17" fill="#ffb84d"/><text x="392" y="350" fill="#101827">4</text>
+<circle cx="225" cy="130" r="17" fill="#ffb84d"/><text x="225" y="135" fill="#101827">5</text>
+<circle cx="620" cy="130" r="17" fill="#ffb84d"/><text x="620" y="135" fill="#101827">5</text>
+</g>
+</svg>

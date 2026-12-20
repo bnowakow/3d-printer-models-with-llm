@@ -1,0 +1,36 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1100" height="760" viewBox="0 0 1100 760">
+<defs><marker id="arrow" viewBox="0 0 10 10" refX="5" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse"><path d="M9 1 1 5 9 9" fill="none" stroke="#ffc45b" stroke-width="1.7"/></marker></defs>
+<rect width="1100" height="760" fill="#111c2c"/>
+<style>text{font-family:Arial,sans-serif;fill:#edf3fa}.title{font-size:30px;font-weight:bold}.head{font-size:22px;font-weight:bold}.note{font-size:17px}.small{font-size:15px;fill:#c4cfda}.arrow{stroke:#ffc45b;stroke-width:3;marker-start:url(#arrow);marker-end:url(#arrow)}.guide{stroke:#ffc45b;stroke-width:2;stroke-dasharray:6 5}.gauge{fill:#4ab8d8}.fork{fill:#e05258}.axle{fill:#b8c2c9}.wheel{fill:#303a45;stroke:#929da8;stroke-width:2}</style>
+<text x="45" y="55" class="title">LEGO 11380 — measure the support spacing</text>
+<text x="45" y="88" class="small">Look straight down at the wheel and axle. The wheel runs away from you; the gray axle runs left to right.</text>
+<g transform="translate(0,120)">
+<text x="46" y="15" class="head">A. Front wheel</text>
+<rect x="405" y="44" width="70" height="188" rx="25" class="wheel"/>
+<rect x="303" y="76" width="34" height="116" rx="8" class="fork"/><rect x="544" y="76" width="34" height="116" rx="8" class="fork"/>
+<rect x="255" y="120" width="371" height="30" rx="9" class="axle"/>
+<rect x="250" y="101" width="35" height="70" rx="4" class="gauge"/><rect x="596" y="101" width="35" height="70" rx="4" class="gauge"/>
+<line x1="250" y1="70" x2="250" y2="190" class="guide"/><line x1="596" y1="70" x2="596" y2="190" class="guide"/>
+<line x1="250" y1="59" x2="596" y2="59" class="arrow"/>
+<text x="350" y="50" fill="#ffc45b" font-size="20" font-weight="bold">A = ? mm</text>
+<text x="665" y="92" class="note">Blue = your printed 8 mm gauges</text>
+<text x="665" y="124" class="note">Red = fixed fork ends</text>
+<text x="665" y="156" class="note">Gray = axle ends</text>
+<text x="665" y="188" class="note">Dark = tire / rotating wheel</text>
+</g>
+<line x1="45" y1="386" x2="1050" y2="386" stroke="#465569"/>
+<g transform="translate(0,420)">
+<text x="46" y="15" class="head">B. Rear wheel — measure again independently</text>
+<rect x="405" y="44" width="70" height="188" rx="25" class="wheel"/>
+<rect x="289" y="76" width="42" height="116" rx="8" class="fork"/><rect x="554" y="76" width="42" height="116" rx="8" class="fork"/>
+<rect x="243" y="120" width="400" height="30" rx="9" class="axle"/>
+<rect x="237" y="101" width="35" height="70" rx="4" class="gauge"/><rect x="609" y="101" width="35" height="70" rx="4" class="gauge"/>
+<line x1="237" y1="70" x2="237" y2="190" class="guide"/><line x1="609" y1="70" x2="609" y2="190" class="guide"/>
+<line x1="237" y1="59" x2="609" y2="59" class="arrow"/>
+<text x="349" y="50" fill="#ffc45b" font-size="20" font-weight="bold">B = ? mm</text>
+<text x="665" y="118" class="note">Keep the gauges clear of the chain</text>
+<text x="665" y="150" class="note">and brake disc while measuring.</text>
+</g>
+<rect x="45" y="690" width="1005" height="50" rx="8" fill="#22344a"/>
+<text x="62" y="721" class="note">Measure from the LEFT edge of one blue gauge to the LEFT edge of the other. Send A and B in mm.</text>
+</svg>
