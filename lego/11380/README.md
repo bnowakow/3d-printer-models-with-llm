@@ -25,12 +25,6 @@ The flat base and axle uprights are one printed wheel stand. The two wall arms s
 
 [Open the stand-to-arm diagram full size](11380-wall-stand-assembly-3d.svg).
 
-![Five-step assembly sheet with a 3D close-up of the wheel stand on its wall arms](11380-wall-assembly.svg)
-
-![Arm hole map: bolt positions joining each pair of wall arms to a stand base](11380-arm-to-stand-holes.svg)
-
-![Rail hole map: bolt positions joining the rails to the rear and front stand bases](11380-rail-to-stand-holes.svg)
-
 1. Make four identical arm pairs. Overlap each arm and extension by 40 mm; align and bolt their **three** lap holes.
 2. Put two arm pairs **under** each wheel stand base, one at each edge of its 80 mm depth. Align the two stand attachment holes in each pair with the four base pilots. The rear closed oval faces the room/crank side.
 3. Position the stands 360 mm axle-center to axle-center. Put a rear and front rail half along each outer edge. The rear rail attaches at the rear stand's forward row (local y=70 mm); the front rail attaches at the front stand's rearward row (local y=10 mm). Their 30 mm half-laps meet between the stands.
