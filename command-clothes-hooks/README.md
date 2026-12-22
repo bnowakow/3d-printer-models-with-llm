@@ -2,6 +2,10 @@
 
 Cztery jednoczęściowe haczyki na pojedyncze paski wymienne do haczyków. Materiał spoczywa w zagłębieniu za uniesionym czubkiem. Czubek zwęża się w przekroju bocznym i kończy obłym łukiem. Boczne krawędzie mają fazę 0,6 mm.
 
+![Cztery haczyki w rozmiarach Mini, S, M i L](../images/command-clothes-hooks.png)
+
+![Profile boczne czterech haczyków z wymiarami płytki i zasięgiem](profile-preview.svg)
+
 | Pasek wymienny | Typowy wymiar paska z języczkiem, szer. × dł. | Płytka, szer. × wys. | Odstęp od ściany do przodu | Plik |
 | --- | ---: | ---: | ---: | --- |
 | Mini 17020 | 13 × 30 mm | 17 × 24 mm | 21 mm | [STL](command-hook-mini.stl) |

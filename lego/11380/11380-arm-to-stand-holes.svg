@@ -15,7 +15,7 @@
 <text x="255" y="144" font-size="20" fill="#17334b" font-weight="bold">REAR STAND — frontward row takes rails</text>
 <text x="747" y="197" font-size="16" fill="#17334b" font-weight="normal">arm at base edge y = 10 mm</text>
 <text x="747" y="379" font-size="16" fill="#17334b" font-weight="normal">arm at base edge y = 70 mm</text>
-<line x1="291" y1="187" x2="687" y2="187" stroke="#7cbbcc" stroke-width="3" stroke-linecap="round" stroke-dasharray='6 6'/>
+<line x1="291" y1="367" x2="687" y2="367" stroke="#7cbbcc" stroke-width="3" stroke-linecap="round" stroke-dasharray='6 6'/>
 <text x="350" y="358" font-size="17" fill="#b05822" font-weight="bold">RAILS also on TOP at this row →</text>
 <rect x="110" y="480" width="735" height="46" rx="0" fill="#638ea3" stroke="#426078" stroke-width="2"/>
 <rect x="110" y="660" width="735" height="46" rx="0" fill="#638ea3" stroke="#426078" stroke-width="2"/>

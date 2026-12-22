@@ -31,7 +31,8 @@ def base(y,label,rail_at):
  text(o,x,y-13,label,20,weight='bold')
  text(o,747,y+40,'arm at base edge y = 10 mm',16)
  text(o,747,y+222,'arm at base edge y = 70 mm',16)
- line(o,xx if False else x+36,y+30,x+w-36,y+30,'#7cbbcc','6 6')
+ rail_y=y+210 if rail_at=='bottom' else y+30
+ line(o,x+36,rail_y,x+w-36,rail_y,'#7cbbcc','6 6')
  if rail_at=='bottom':text(o,x+95,y+201,'RAILS also on TOP at this row →',17,'#b05822','bold')
  else:text(o,x+95,y+22,'← RAILS also on TOP at this row',17,'#b05822','bold')
 base(157,'REAR STAND — frontward row takes rails','bottom')
