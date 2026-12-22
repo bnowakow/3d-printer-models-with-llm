@@ -4,6 +4,8 @@ Open [11380-wall-mount-A1-mini.3mf](11380-wall-mount-A1-mini.3mf) for the comple
 
 The wheel center plane is designed to sit about **100 mm from the wall**, estimated from ruler photos. The 156 mm stand bases start about 22 mm from the wall. The bike, handlebar and pedals must be checked against the actual wall before drilling. The front and rear stands differ in axle spacing; the rear crank-side seat is a closed oval. The stand base and its uprights are a single print.
 
+![Assembled wall mount: four wall arms, front and rear wheel stands, and two connecting rails](../../images/lego-11380-wall-mount.png)
+
 ## Current files
 
 | Part | Quantity | STL | Individual 3MF |
@@ -18,6 +20,12 @@ The wheel center plane is designed to sit about **100 mm from the wall**, estima
 ## Assembly
 
 Use the [picture-led sequence](11380-wall-assembly.svg), [3D stand-to-arm view](11380-wall-stand-assembly-3d.svg), [arm hole map](11380-arm-to-stand-holes.svg), and [rail hole map](11380-rail-to-stand-holes.svg).
+
+![Five-step assembly sheet with a 3D close-up of the wheel stand on its wall arms](11380-wall-assembly.svg)
+
+![Arm hole map: bolt positions joining each pair of wall arms to a stand base](11380-arm-to-stand-holes.svg)
+
+![Rail hole map: bolt positions joining the rails to the rear and front stand bases](11380-rail-to-stand-holes.svg)
 
 1. Make four identical arm pairs. Overlap each arm and extension by 40 mm; align and bolt their **three** lap holes.
 2. Put two arm pairs **under** each wheel stand base, one at each edge of its 80 mm depth. Align the two stand attachment holes in each pair with the four base pilots. The rear closed oval faces the room/crank side.
