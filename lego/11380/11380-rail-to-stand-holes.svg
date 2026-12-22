@@ -1,0 +1,33 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1100" height="1120" viewBox="0 0 1100 1120">
+<rect width="1100" height="100%" fill="#f4f7f9"/>
+<style>text{font-family:Arial,Helvetica,sans-serif;fill:#17334b}</style>
+<text x="38" y="48" font-size="29" font-weight="bold">B. RAILS → STAND BASES</text>
+<text x="38" y="78" font-size="17" fill="#4d6576">Top view. The rails run from REAR to FRONT; the dark dots are the rail lap bolts.</text>
+<rect x="39" y="120" width="21" height="802" rx="0" fill="#a8b4bc" stroke="#426078" stroke-width="2"/>
+<text x="35" y="950" font-size="17" fill="#17334b" font-weight="bold">WALL</text>
+<rect x="230" y="165" width="520" height="132" rx="7" fill="#b7e0e6" stroke="#26758b" stroke-width="2"/>
+<rect x="230" y="848" width="520" height="132" rx="7" fill="#b7e0e6" stroke="#26758b" stroke-width="2"/>
+<text x="780" y="211" font-size="22" fill="#17334b" font-weight="bold">REAR stand</text>
+<text x="780" y="890" font-size="22" fill="#17334b" font-weight="bold">FRONT stand</text>
+<rect x="253" y="254" width="34" height="381" rx="0" fill="#5198b9" stroke="#426078" stroke-width="2"/>
+<rect x="253" y="574" width="34" height="317" rx="0" fill="#3481a4" stroke="#426078" stroke-width="2"/>
+<circle cx="270" cy="277" r="11" fill="#e4713c" stroke="white" stroke-width="2"/>
+<circle cx="270" cy="868" r="11" fill="#e4713c" stroke="white" stroke-width="2"/>
+<circle cx="270" cy="596" r="8" fill="#344e65" stroke="white" stroke-width="2"/>
+<circle cx="270" cy="619" r="8" fill="#344e65" stroke="white" stroke-width="2"/>
+<rect x="693" y="254" width="34" height="381" rx="0" fill="#5198b9" stroke="#426078" stroke-width="2"/>
+<rect x="693" y="574" width="34" height="317" rx="0" fill="#3481a4" stroke="#426078" stroke-width="2"/>
+<circle cx="710" cy="277" r="11" fill="#e4713c" stroke="white" stroke-width="2"/>
+<circle cx="710" cy="868" r="11" fill="#e4713c" stroke="white" stroke-width="2"/>
+<circle cx="710" cy="596" r="8" fill="#344e65" stroke="white" stroke-width="2"/>
+<circle cx="710" cy="619" r="8" fill="#344e65" stroke="white" stroke-width="2"/>
+<line x1="230" y1="1060" x2="750" y2="1060" stroke="#506c80" stroke-width="3" stroke-linecap="round" />
+<text x="252" y="1034" font-size="17" fill="#17334b" font-weight="normal">Two sides, same pattern: rail + base + arm at orange holes.</text>
+<text x="784" y="614" font-size="17" fill="#17334b" font-weight="bold">30 mm overlap</text>
+<text x="784" y="643" font-size="17" fill="#17334b" font-weight="normal">2 bolts per side</text>
+<text x="784" y="672" font-size="17" fill="#17334b" font-weight="normal">(4 lap bolts total)</text>
+<text x="780" y="278" font-size="16" fill="#17334b" font-weight="normal">Rail starts at frontward</text>
+<text x="780" y="302" font-size="16" fill="#17334b" font-weight="normal">row of rear base</text>
+<text x="780" y="943" font-size="16" fill="#17334b" font-weight="normal">Rail ends at rearward</text>
+<text x="780" y="967" font-size="16" fill="#17334b" font-weight="normal">row of front base</text>
+</svg>

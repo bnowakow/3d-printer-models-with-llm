@@ -6,7 +6,8 @@ wheelbase = 360;                 // 45 LEGO pitches; verify on built model
 wheel_diameter = 241;
 tire_width = 12;
 axle_height = 127;               // gives 6.5 mm wheel-to-table clearance
-support_offset = 22;             // placeholder; photo shows front/rear may differ
+front_support_offset = 34;       // photo estimate: ~68 mm between front contacts
+rear_support_offset = 48;        // photo estimate: ~96 mm between rear contacts
 notch_width = 8;                 // printed gauge fits all four axle ends with slight play
 notch_depth = 8;
 foot_length = 78;
@@ -40,10 +41,13 @@ module tie() { cube([tie_length,tie_width,tie_thickness]); }
 if (part == "support") support();
 else if (part == "tie") tie();
 else if (part == "assembly") {
-    for (x=[0,wheelbase], y=[-support_offset,support_offset])
-        translate([x-foot_length/2,y-foot_width/2,0]) support();
-    // Tie bars show their intended positions. Fasteners/joints are not designed yet.
-    for (y=[-support_offset,support_offset])
+    for (x=[0,wheelbase])
+        for (y=[-(x==0 ? rear_support_offset : front_support_offset),
+                 (x==0 ? rear_support_offset : front_support_offset)])
+            translate([x-foot_length/2,y-foot_width/2,0]) support();
+    // Tie bars remain placeholders: rear and front lateral positions differ.
+    // These bars DO NOT connect to the front supports; redesign before print.
+    for (y=[-rear_support_offset,rear_support_offset])
         translate([foot_length/2,y-tie_width/2,0]) tie();
     // Reference tires, not part of the printable model.
     for (x=[0,wheelbase])

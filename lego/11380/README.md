@@ -1,49 +1,48 @@
-# LEGO 11380 road bike stand — geometry prototype
+# LEGO 11380 compact wall mount — current model
 
-[OpenSCAD prototype](11380-axle-stand-prototype.scad) shows four saddles around the wheel axle areas and two longitudinal tie bars. It raises both 241 mm tires about 6.5 mm above the table, leaving the wheels free to rotate. Two saddles per axle prevent lateral rocking; the tie bars are placeholders and currently have **no fastening joints**. Do not print this as a finished stand.
+Open [11380-wall-mount-A1-mini.3mf](11380-wall-mount-A1-mini.3mf) for the complete **six-plate Bambu A1 mini project**. Plate 1 contains the front and rear wheel stands; plate 2 contains four rail halves; plates 3–6 each contain one wall arm and one extension. The four arm pairs are interchangeable. The project keeps the user's Auto Orient layout, 6 wall loops and 35% gyroid infill. Bambu Studio sliced all six plates after the four arm/extension holes were changed to through holes.
 
-The 360 mm wheelbase is 45 standard LEGO 8 mm pitches, corroborated by a published 36 cm measurement. Tire size is 241 × 12 mm. Axle height, fork contact shape, side offsets, pedal sweep and any attachment to the bicycle are estimates. Before producing STL or 3MF, inspect or measure accessible fixed frame points at both hubs, then add a positive retaining interface and printable joints to the two tie bars. Also check that the front steering remains centered and that a full pedal revolution clears the stand.
+The wheel center plane is designed to sit about **100 mm from the wall**, estimated from ruler photos. The 156 mm stand bases start about 22 mm from the wall. The bike, handlebar and pedals must be checked against the actual wall before drilling. The front and rear stands differ in axle spacing; the rear crank-side seat is a closed oval. The stand base and its uprights are a single print.
 
-Open the source in OpenSCAD with `part="assembly"` for the overall layout. The `support` and `tie` selectors show individual unjoined pieces. Neither selector represents a validated print file.
+## Current files
 
-Sources: [LEGO instructions](https://www.lego.com/en-us/service/building-instructions/11380), [LEGO product description](https://www.lego.com/en-gb/product/road-bike-11380), and [dimensioned review](https://stonewars.com/reviews/lego-icons-road-bike-11380-review/).
+| Part | Quantity | STL | Individual 3MF |
+| --- | ---: | --- | --- |
+| Front wheel stand | 1 | [front stand](11380-front-stand.stl) | [front stand](11380-front-stand.3mf) |
+| Rear wheel stand | 1 | [rear stand](11380-rear-stand.stl) | [rear stand](11380-rear-stand.3mf) |
+| Front rail half | 2 | [front rail](11380-connector-rail-front-half.stl) | [front rail](11380-connector-rail-front-half.3mf) |
+| Rear rail half | 2 | [rear rail](11380-connector-rail-rear-half.stl) | [rear rail](11380-connector-rail-rear-half.3mf) |
+| Wall arm | 4 | [wall arm](11380-wall-arm.stl) | [wall arm](11380-wall-arm.3mf) |
+| Short arm extension | 4 | [extension](11380-wall-arm-extension.stl) | [extension](11380-wall-arm-extension.3mf) |
 
-## Checks on your assembled bike
+## Assembly
 
-The orange numbers in [the visualization](11380-prototype-visualization.svg) identify the dimensions that require a physical check:
+Use the [picture-led sequence](11380-wall-assembly.svg), [3D stand-to-arm view](11380-wall-stand-assembly-3d.svg), [arm hole map](11380-arm-to-stand-holes.svg), and [rail hole map](11380-rail-to-stand-holes.svg).
 
-1. **Fixed contact at both axles:** Photograph the left and right sides of each hub straight on. Show the fork/frame parts that remain stationary when the wheel turns, with a ruler beside them. Measure any exposed straight section available for a saddle. The prototype's 10 mm notch is only a placeholder.
-2. **Lateral spacing:** Measure between the stationary contact surfaces on opposite sides of each wheel, and note the width of each surface. The prototype currently puts saddle centers 44 mm apart at both wheels; the front and rear may differ.
-3. **Attachment and stiffness:** Check where the two long bars can join the supports without touching the model. The illustrated bars currently have no connector or fastener, so this is not yet a rigid assembly.
-4. **Pedal sweep:** Turn the cranks through a full revolution and measure the lowest and widest point of both pedals relative to the axle supports. Check chainring and chain clearance too.
-5. **Wheel height and steering:** Confirm the wheelbase with wheels straight and measure tire outside diameter. Check whether 6.5 mm of free space under each wheel is enough for the tire to spin without rubbing, including while steering the front wheel.
+1. Make four identical arm pairs. Overlap each arm and extension by 40 mm; align and bolt their **three** lap holes.
+2. Put two arm pairs **under** each wheel stand base, one at each edge of its 80 mm depth. Align the two stand attachment holes in each pair with the four base pilots. The rear closed oval faces the room/crank side.
+3. Position the stands 360 mm axle-center to axle-center. Put a rear and front rail half along each outer edge. The rear rail attaches at the rear stand's forward row (local y=70 mm); the front rail attaches at the front stand's rearward row (local y=10 mm). Their 30 mm half-laps meet between the stands.
+4. At each rail end, bolt through **rail → stand base → arm**. At the other four stand corners, bolt through **stand base → arm**. Bolt each rail half-lap at both of its aligned holes. Use washers and locknuts, not threads cut into printed plastic.
+5. Hold the frame level against the wall, mark the four holes in each flange (16 wall fixings total), and use anchors chosen for the actual wall. Support the bike independently during the first fit, wheel-turn and full pedal-turn checks.
 
-A photo with a ruler from each side of the front and rear hubs is the most useful next input. Do not mount the bike on the notched prototype until the stationary contact parts are identified.
+### Bolt lengths after the through-hole change
 
-## Photo check — 19 December 2026
+These are estimated under-head M4 bolt lengths with ordinary washers on both sides, a locknut, and visible thread beyond the nut. Check your actual washers and nuts against a printed part. **The near-wall stand hole passes through about 80 mm of diagonal web**; the earlier M4×30/35 shopping list is obsolete.
 
-The user's nine photos show approximately 24 cm outside tire diameter and approximately 36 cm axle spacing, consistent with the initial dimensions. At the front fork, gray axle ends protrude beyond both red fork tips. At the rear, the gray axle end and adjacent red rear dropout are visible; the brake disc, drivetrain and spokes must remain untouched. The top view shows a much wider rear drivetrain envelope than the tire alone. The 44 mm support-center spacing and 10 mm notch in the CAD **are not validated** by these photos: the tape is angled or offset from the precise contact surfaces and cannot establish the axle-end diameter or exposed length to print tolerance.
+| Joint | Count | Approximate printed stack | Suggested bolt |
+| --- | ---: | ---: | --- |
+| Outer two arm/extension lap holes | 8 | 10 mm | M4×20 |
+| Lap hole closest to wall, through short web | 4 | 15 mm | M4×25 |
+| Rail half-laps | 4 | 8 mm | M4×20 |
+| Stand + far extension, no rail | 2 | 21 mm | M4×35 |
+| Rail + stand + far extension | 2 | 29 mm | M4×40 |
+| Stand + near wall arm through web, no rail | 2 | 88 mm | M4×100 |
+| Rail + stand + near wall arm through web | 2 | 96 mm | M4×110 |
 
-The original design's four identical saddles are therefore only a concept. The front and rear contacts should be separate variants, with a round, shallow seat for each stationary exposed axle end (if confirmed stationary by hand) and a retaining feature that does not press on the rotating wheel. Front steering should be centered or constrained. Tie bars must connect rigidly while remaining outside the crank and chain sweep. A small axle-fit coupon is the appropriate first print before the full-height supports.
+Totals: **12× M4×20, 4× M4×25, 2× M4×35, 2× M4×40, 2× M4×100, 2× M4×110**. Printed pilots need drilling to suit the through bolts. The wall flange is 12 mm thick and has 6 mm through holes; wall screw length and anchor type depend on the wall material.
 
-## Small fit gauges
+The arm joint and wall fixings have not been physically load tested. Do not rely on the model until the assembled mount is tested on its actual wall, including repeated pedal movement and checking for uplift at either axle seat.
 
-Run `python3 make-fit-gauges.py` to regenerate the three individual STL gauges and the combined [3MF plate](11380-axle-fit-gauges.3mf). Each 24 × 10 × 11 mm coupon has a shallow 5.6 mm deep U seat. The three openings are 5.0, 5.3 and 5.6 mm, in that order along the Y direction of the 3MF plate. They lie flat at Z=0 and need no support. The 3MF is a generic mesh plate; select your **Bambu A1** printer and desired filament/profile in Bambu Studio before slicing.
+## Regeneration
 
-Try the coupons *gently* on the exposed stationary gray axle ends at both front and rear. Do not force them over a LEGO element or let the gauge touch a rotating wheel, brake disc, chain or spoke. Record which opening sits without strain and whether the seat reaches the axle end with the 10 mm gauge thickness. A fit against a stationary end does not yet verify the full stand's stability or pedal clearance.
-
-## Fit trial 2 — collar clearance
-
-The first printed 5.6 mm gauge stopped short of the end on the photographed rear axle. The 10 mm gauge thickness and narrow seat could both contribute: the gray collar beside the red frame is visibly larger than the exposed tip. The revised 3MF plate contains four 28 × 5 × 14 mm gauges with 7, 8, 9, and 10 mm open seats, each 10 mm deep. Their centers are 11 mm apart on the plate in increasing order. Test each lightly against the stationary gray collar and against the exposed tip; note which surface actually bears weight, and do not force a gauge over the collar. The combined plate and individual STL files have a `v2` suffix. The source script now regenerates v2; v1 files remain for comparison.
-
-## Rear axle fit result
-
-On the photographed rear axle, the v2 7 mm opening barely enters and pushes the adjacent LEGO sides outward. The v2 **8 mm opening seats with slight play**. Use 8 mm as the rear trial opening; do not use 7 mm there. The current CAD source now displays an 8 mm opening for the layout, but its four identical support positions, contact depth, full-height stiffness and front axle interface remain untested. Check the v2 8 mm gauge on each exposed front axle end separately before committing to front support dimensions.
-
-## All four axle ends
-
-The user confirmed that the v2 **8 mm** gauge gives the same good fit at all four exposed axle ends. The 7 mm gauge flexes the adjacent LEGO assembly and must not be used. The contact opening dimension is therefore established for the next prototype. Still verify the position of each tall upright relative to the brake rotor, chain, crank and spokes, and the lateral distance between contact centers before printing a full assembled stand.
-
-## Upright spacing measurement
-
-See [the axle-spacing diagram](11380-measure-axle-spacing.svg). Seat one 8 mm gauge on each exposed stationary axle end of the front wheel. Measure from the left edge of the left gauge to the left edge of the right gauge; record **A**. Repeat on the rear wheel for **B**. Using the same edge on both identical 5 mm thick gauges gives the gauge center-to-center distance. Keep the bicycle upright and the tape across the axle, not diagonally along the frame. The front and rear dimensions may differ because the rear drivetrain is wider.
+Run [make-stand.py](make-stand.py), [make-wall-mount.py](make-wall-mount.py), then [make-a1-mini-project.py](make-a1-mini-project.py). The latter uses [source/auto-oriented-layout.3mf](source/auto-oriented-layout.3mf) as its plate layout template. The current diagrams come from [make-hole-maps.py](make-hole-maps.py), [make-wall-assembly.py](make-wall-assembly.py) and [make-wall-stand-assembly-3d.py](make-wall-stand-assembly-3d.py). Historical print trials, old drawings and previous notes are in [prototypes](prototypes/).

@@ -1,0 +1,36 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1100" height="945" viewBox="0 0 1100 945">
+<rect width="1100" height="100%" fill="#f4f7f9"/>
+<style>text{font-family:Arial,Helvetica,sans-serif;fill:#17334b}</style>
+<text x="38" y="48" font-size="29" font-weight="bold">A. ARM PAIRS → WHEEL STAND BASES</text>
+<text x="38" y="78" font-size="17" fill="#4d6576">Top view. Blue bars are the TWO assembled arms UNDER one stand base; orange circles use M4 bolts.</text>
+<rect x="36" y="117" width="25" height="605" rx="0" fill="#a8b4bc" stroke="#426078" stroke-width="2"/>
+<text x="36" y="750" font-size="18" fill="#17334b" font-weight="bold">WALL</text>
+<rect x="110" y="164" width="735" height="46" rx="0" fill="#638ea3" stroke="#426078" stroke-width="2"/>
+<rect x="110" y="344" width="735" height="46" rx="0" fill="#638ea3" stroke="#426078" stroke-width="2"/>
+<rect x="255" y="157" width="468" height="240" rx="8" fill="#b7e0e6" stroke="#26758b" stroke-width="2"/>
+<circle cx="291" cy="187" r="11" fill="#e4713c" stroke="white" stroke-width="2"/>
+<circle cx="291" cy="367" r="11" fill="#e4713c" stroke="white" stroke-width="2"/>
+<circle cx="687" cy="187" r="11" fill="#e4713c" stroke="white" stroke-width="2"/>
+<circle cx="687" cy="367" r="11" fill="#e4713c" stroke="white" stroke-width="2"/>
+<text x="255" y="144" font-size="20" fill="#17334b" font-weight="bold">REAR STAND — frontward row takes rails</text>
+<text x="747" y="197" font-size="16" fill="#17334b" font-weight="normal">arm at base edge y = 10 mm</text>
+<text x="747" y="379" font-size="16" fill="#17334b" font-weight="normal">arm at base edge y = 70 mm</text>
+<line x1="291" y1="187" x2="687" y2="187" stroke="#7cbbcc" stroke-width="3" stroke-linecap="round" stroke-dasharray='6 6'/>
+<text x="350" y="358" font-size="17" fill="#b05822" font-weight="bold">RAILS also on TOP at this row →</text>
+<rect x="110" y="480" width="735" height="46" rx="0" fill="#638ea3" stroke="#426078" stroke-width="2"/>
+<rect x="110" y="660" width="735" height="46" rx="0" fill="#638ea3" stroke="#426078" stroke-width="2"/>
+<rect x="255" y="473" width="468" height="240" rx="8" fill="#b7e0e6" stroke="#26758b" stroke-width="2"/>
+<circle cx="291" cy="503" r="11" fill="#e4713c" stroke="white" stroke-width="2"/>
+<circle cx="291" cy="683" r="11" fill="#e4713c" stroke="white" stroke-width="2"/>
+<circle cx="687" cy="503" r="11" fill="#e4713c" stroke="white" stroke-width="2"/>
+<circle cx="687" cy="683" r="11" fill="#e4713c" stroke="white" stroke-width="2"/>
+<text x="255" y="460" font-size="20" fill="#17334b" font-weight="bold">FRONT STAND — rearward row takes rails</text>
+<text x="747" y="513" font-size="16" fill="#17334b" font-weight="normal">arm at base edge y = 10 mm</text>
+<text x="747" y="695" font-size="16" fill="#17334b" font-weight="normal">arm at base edge y = 70 mm</text>
+<line x1="291" y1="503" x2="687" y2="503" stroke="#7cbbcc" stroke-width="3" stroke-linecap="round" stroke-dasharray='6 6'/>
+<text x="350" y="495" font-size="17" fill="#b05822" font-weight="bold">← RAILS also on TOP at this row</text>
+<rect x="77" y="782" width="943" height="124" rx="9" fill="#e4edf2" stroke="none" stroke-width="2"/>
+<text x="100" y="816" font-size="19" fill="#17334b" font-weight="bold">Each orange hole: 1 M4 bolt through stand base → arm shelf.</text>
+<text x="100" y="846" font-size="18" fill="#17334b" font-weight="normal">At the rail row, that SAME bolt also goes through the rail on top.</text>
+<text x="100" y="876" font-size="18" fill="#17334b" font-weight="normal">Four stand bolts per stand = eight total. Join each arm lap with 3 OTHER bolts first.</text>
+</svg>
