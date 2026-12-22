@@ -61,6 +61,19 @@ Totals: **12× M4×20, 4× M4×25, 2× M4×35, 2× M4×40, 2× M4×100, 2× M4×
 
 The arm joint and wall fixings have not been physically load tested. Do not rely on the model until the assembled mount is tested on its actual wall, including repeated pedal movement and checking for uplift at either axle seat.
 
+### Load test results
+
+Test one printed arm and extension **before drilling the wall**, using the [100 mm layout test method](prototypes/strength-review.md#physical-test-for-the-100-mm-layout). A weight hung from the bare arm at 100 mm does not load the lap joint, so follow the load positions given there.
+
+| Test, one arm | Maximum load | Result | Tip deflection at maximum | Tip offset after unloading |
+| --- | ---: | --- | ---: | ---: |
+| A: bar on 34/166 mm holes, loaded at 100 mm | 3 kg | Not tested yet | – | – |
+| B: hung from 166 mm hole | 3 kg | Not tested yet | – | – |
+| B: 24-hour hold at 166 mm | 2 kg | Not tested yet | – | – |
+| C: inverted, hung from 166 mm hole | 1 kg | Not tested yet | – | – |
+
+Test date, filament, print settings and fixture: not recorded yet.
+
 ## Regeneration
 
 Run [make-stand.py](make-stand.py), [make-wall-mount.py](make-wall-mount.py), then [make-a1-mini-project.py](make-a1-mini-project.py). The latter uses [source/auto-oriented-layout.3mf](source/auto-oriented-layout.3mf) as its plate layout template. The current diagrams come from [make-hole-maps.py](make-hole-maps.py), [make-wall-assembly.py](make-wall-assembly.py) and [make-wall-stand-assembly-3d.py](make-wall-stand-assembly-3d.py). Historical print trials, old drawings and previous notes are in [prototypes](prototypes/).

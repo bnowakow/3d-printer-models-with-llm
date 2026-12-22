@@ -1,6 +1,6 @@
 # LEGO 11380 wall mount: preliminary load review
 
-**Revision note (100 mm layout):** The current compact arm layout places the wheel center plane approximately 100 mm from the wall. The calculations below describe the **earlier 198 mm layout** and are retained as a more demanding gravity-bending comparison; their lap point-load model does not describe the new two-bolt support path. At 1 kg, a 100 mm wall offset would give roughly **0.98 N·m** of total gravity moment, before hand forces. A 20 N disturbance applied 100 mm from the wall would contribute up to **2.0 N·m**, depending on its direction and where it is reacted. No new safe working load is established.
+**Revision note (100 mm layout):** The current compact arm layout places the wheel center plane approximately 100 mm from the wall. The calculations below describe the **earlier 198 mm layout** and are retained as a more demanding gravity-bending comparison; their lap point-load model does not describe the new two-bolt support path. At 1 kg, a 100 mm wall offset would give roughly **0.98 N·m** of total gravity moment, before hand forces. A 20 N disturbance applied 100 mm from the wall would contribute up to **2.0 N·m**, depending on its direction and where it is reacted. No new safe working load is established. The [physical test](#physical-test-for-the-100-mm-layout) below has been updated for the current layout.
 
 This is a hand calculation from the generated geometry, **not a physical load test or a finite-element validation**. It does not certify the mount. The filament, print direction and bonding, bolt preload, actual wall, anchors, installed dimensions and bicycle mass have not been established.
 
@@ -9,7 +9,7 @@ This is a hand calculation from the generated geometry, **not a physical load te
 - Four arms carry two 156 × 80 mm stands. Each arm has a 12 mm deep wall flange, a 40 mm wide shelf and a 40 mm long extension lap.
 - At the lap, the wall-arm shelf and extension are each approximately **5 mm thick**, together approximately 10 mm. There are **three** aligned Ø4 mm nominal printed pilot positions per lap, at x = 132, 145 and 155 mm from the wall. The M4 clearance drilling and washers change the local section.
 - Each wall flange has four Ø6 mm through holes, two at z = 25 mm and two at z = 75 mm: **50 mm** between lower and upper rows.
-- The nominal wheel axle line is approximately **198 mm from the wall**. The first stand attachment is at approximately x = 132 mm; actual load transfer through the upright and base is more complicated than a single point load.
+- In the earlier layout, the nominal wheel axle line was approximately **198 mm from the wall** (it is now 100 mm). The first stand attachment is at approximately x = 132 mm; actual load transfer through the upright and base is more complicated than a single point load.
 
 ## Static example, assuming a 5 kg model
 
@@ -34,8 +34,50 @@ If the bicycle weighs under 1 kg, gravity is under **9.81 N** total. A person pr
 
 For scale, if a **20 N vertical** disturbance were carried by **only one arm** at the 198 mm axle line, its wall moment would be **3.96 N·m** and its moment at the start of the lap (x = 120 mm) **1.56 N·m**. In the simplified one-layer beam model this is **9.4 MPa nominal bending stress** at the lap, before concentrations or print-direction effects. This is a deliberately pessimistic force path, not a prediction of the actual reaction. Reversing the force can also put the joint in peel and lift a wheel out of an open seat, which the bending number does not assess.
 
-## Findings and physical test
+## Findings
 
 The calculation **does not establish a safe working load**. The critical unknowns are the drilled 5 mm lap sections, layer adhesion and creep, local bolt bearing and possible prying, stand-to-arm connections, open-seat retention under uplift, and the wall anchors. The long-term load and repeated pedal input make a one-time static check insufficient. The previous assembly instructions counted two lap bolts per arm despite three aligned pilot positions; they now specify all three, for **24 M4 bolts** in the assembly.
 
-Before use, print and assemble one complete arm and lap with the intended filament, orientation, washers and bolts. Fix it to a representative wall substrate or a rigid test fixture, and apply a measured vertical load at the actual stand location, approximately 198 mm from the wall. Begin below the estimated share of the bike weight, increase gradually, and inspect for whitening, cracks, separation, permanent deflection and loose bolts. Repeat for all four arms, then test the assembled mount with the bicycle supported independently while turning the wheels and pedaling gently. Record mass, applied load, duration, deflection, wall material and fixings. A successful single-arm test does not certify the wall installation or long-term creep resistance.
+## Physical test for the 100 mm layout
+
+### Why the weight cannot simply move from 198 mm to 100 mm
+
+Positions are distances from the wall face, checked against `make-wall-mount.py`, `make-stand.py` and the exported STLs.
+
+| Feature | Position |
+| --- | ---: |
+| Stand base | 22–178 mm |
+| Near stand hole | 34 mm |
+| **Wheel center plane** | **100 mm** |
+| Arm/extension lap | 120–160 mm |
+| Lap bolts | 132, 145, 155 mm |
+| Far stand hole | 166 mm |
+| Extension tip | 194 mm |
+
+The wheel center plane is on the wall side of the lap. A weight hung directly from the bare arm at 100 mm puts **no bending moment on the lap or extension**, so it would miss the joint most in need of testing. In the real mount, the stand base bridges the arm between the holes at 34 and 166 mm. A centered load divides about equally between those holes if the base is much stiffer than the arm. The test therefore uses two load positions:
+
+- **A, normal load path:** a stiff bar resting on spacers at 34 and 166 mm, loaded at **100 mm**.
+- **B, far-hole load:** the weight hung directly from the hole at **166 mm**. This is deliberately harsher and covers the load tipping outward, away from the wall.
+
+| Test, one arm | Moment at wall | Moment at lap start (x = 120 mm) | Nominal stress, one 40 × 5 mm layer |
+| --- | ---: | ---: | ---: |
+| Bare arm, 3 kg at 100 mm (*not used*) | 2.94 N·m | 0 | 0 |
+| A: 3 kg at 100 mm on the bar | 2.94 N·m | 0.68 N·m | 4.1 MPa |
+| B: 3 kg at 166 mm | 4.89 N·m | 1.35 N·m | 8.1 MPa |
+| C: 1 kg at 166 mm, arm inverted | 1.63 N·m | 0.45 N·m | 2.7 MPa |
+
+The stress column uses the same simplified one-layer model as above, without hole concentrations or layer-adhesion effects. The 3 kg maximum is a chosen test load: a 1 kg bike plus a 20 N (about 2 kg) push, all on one arm. It is **not a rated capacity**. Weigh the bike with the printed stands and rails; if they exceed 1 kg together, raise the maximum to that mass plus 2 kg.
+
+### Method
+
+1. Print one arm and one extension with the filament and settings intended for the final mount. Plate 3 of the current project holds one pair. Drill the three lap holes for M4 and bolt them with washers and locknuts: M4×25 at 132 mm, M4×20 at 145 and 155 mm.
+2. Screw the flange through all four holes to a rigid board or bench, with the arm horizontal. Keep people and feet clear, and put padding under a weight hung only a few centimeters above the floor.
+3. Measure the height of the extension tip, unloaded.
+4. **Test A.** Lay a stiff bar along the shelf on two equal spacers centered at 34 and 166 mm. It must not touch the arm between them. Lay a short crosspiece over the bar at 100 mm and hang the weight from both of its ends, clear of the arm. Load 0.5, 1, 2, then 3 kg, holding each for 10 minutes. Include the bar, crosspiece and container in the weight.
+5. **Test B.** Remove the bar. Hang the weight from an M4 bolt through the 166 mm hole, with a large washer on top. Repeat the same four steps, then leave 2 kg on for 24 hours to look for creep.
+6. **Test C, uplift.** Refix the arm upside down and hang 0.5, then 1 kg from the 166 mm hole, for 10 minutes each. This reverses the load on the lap.
+7. At each step record the tip height and inspect the lap, holes, web and flange. After unloading, wait 10 minutes and measure the tip again.
+
+**Stop and treat the arm as failed** if there is cracking, whitening, layer separation, a gap opening at the lap, a loosened bolt, or sagging that continues during a 10-minute hold. As a working limit, also fail it if the tip stays more than 1 mm from its starting height after unloading.
+
+Record the filament, print settings, load, duration, tip deflection and fixture in the results table in the [current guide](../README.md#load-test-results). Test the other three arms the same way before use. Then test the assembled mount on its actual wall with the bicycle supported independently, turning the wheels and pedaling gently. A successful arm test does not certify the wall fixings, the stand-to-arm bolts, or long-term creep resistance.
