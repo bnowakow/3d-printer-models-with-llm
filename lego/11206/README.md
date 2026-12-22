@@ -4,6 +4,8 @@ First revision for Spidey on his Motorcycle vs. Rhino (11206-1). Keep set-specif
 
 ![LEGO 11206 stand on its own and with both tires in their pockets](11206-motorcycle-stand-preview.png)
 
+![Top view and lengthwise section with the stand, pocket and axle dimensions](11206-motorcycle-stand-dimensions.svg)
+
 ## Fit evidence
 
 - [LEGO instructions page](https://www.lego.com/en-pl/service/building-instructions/11206). The [official PDF](https://www.lego.com/cdn/product-assets/product.bi.core.pdf/6619512.pdf) is also saved as a [local copy](sources/lego-11206-building-instructions.pdf).

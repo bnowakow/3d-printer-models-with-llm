@@ -2,6 +2,10 @@
 
 [Two-plate A1 project](TL-MR100-A1.3mf) · [Tray](tray.stl) · [Lid](lid.stl)
 
+![Tray with the lid lifted above it, solid strip over the antenna channel](case-exploded-preview.png)
+
+![Packed tray from above: router bay, side stops and antenna channel with dimensions](packing-layout.svg)
+
 Check fit before printing. [TP-Link](https://www.tp-link.com/uk/home-networking/5g-4g-router/tl-mr100/v3/) lists a 154 × 114 × 36 mm body. Measure your unit including the bare antenna sockets against the 158 × 128 × 40 mm router bay. Both antennas together, straightened and stacked with connectors at opposite ends, must fit inside 190 × 26 × 40 mm with a little clearance. Antenna dimensions are unverified.
 
 Print both parts open side up. Bambu Studio estimates 1 h 45 min for the tray and 1 h 03 min for the lid with the included A1 PLA settings, 0.4 mm nozzle, 0.28 mm layers, two walls and no supports. Closed size is approximately 196 × 162 × 43 mm.
