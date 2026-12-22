@@ -1,0 +1,194 @@
+{
+  "asus-pa27ucge-mount/PA27UCGE-A1.3mf": {
+    "guide": "asus-pa27ucge-mount/README.md",
+    "statements": [
+      {
+        "quote": "The target printer is the Bambu Lab A1.",
+        "expect": {"printer": "Bambu Lab A1"}
+      },
+      {
+        "quote": "includes the bent pole on plate 3",
+        "expect": {
+          "plates": [
+            {"PA27UCGE-140mm-5-loops-pole-socket.stl": 1},
+            {"PA27UCGE-180mm-webcam-pole-clean-hole.stl": 1},
+            {"PA27UCGE-180mm-webcam-pole-90deg-50mm.stl": 1}
+          ]
+        }
+      }
+    ]
+  },
+  "book-display/open-book-480x312-ledge-a1-deep-A1.3mf": {
+    "guide": "book-display/README.md",
+    "statements": [
+      {
+        "quote": "[deep A1 version](open-book-480x312-ledge-a1-deep-A1.3mf)",
+        "expect": {"printer": "Bambu Lab A1"}
+      }
+    ]
+  },
+  "book-display/open-book-ledge-210w-35d-A1-mini.3mf": {
+    "guide": "book-display/README.md",
+    "statements": [
+      {
+        "quote": "Open [the A1 mini project](open-book-ledge-210w-35d-A1-mini.3mf).",
+        "expect": {"printer": "Bambu Lab A1 mini"}
+      },
+      {
+        "quote": "Plate 1 contains the left half and three connector pins; plate 2 contains the right half.",
+        "expect": {"plates": [{"left": 1, "pin": 3}, {"right": 1}]}
+      }
+    ]
+  },
+  "book-display/open-book-ledge-210w-35d-A1.3mf": {
+    "guide": "book-display/README.md",
+    "statements": [
+      {
+        "quote": "The original one-piece [A1 version](open-book-ledge-210w-35d-A1.3mf)",
+        "expect": {"printer": "Bambu Lab A1", "plates": [{"open-book-ledge-210w-35d": 1}]}
+      }
+    ]
+  },
+  "command-clothes-hooks/command-hooks-A1.3mf": {
+    "guide": "command-clothes-hooks/README.md",
+    "statements": [
+      {
+        "quote": "[Projekt Bambu Lab A1](command-hooks-A1.3mf)",
+        "expect": {"printer": "Bambu Lab A1"}
+      },
+      {
+        "quote": "Płyta 1 zawiera cztery rozmiary. Płyty 2–5 zawierają po jednym haczyku w kolejności Mini, S, M i L.",
+        "expect": {
+          "plates": [
+            {
+              "command-hook-mini.stl": 1,
+              "command-hook-small.stl": 1,
+              "command-hook-medium.stl": 1,
+              "command-hook-large.stl": 1
+            },
+            {"command-hook-mini.stl": 1},
+            {"command-hook-small.stl": 1},
+            {"command-hook-medium.stl": 1},
+            {"command-hook-large.stl": 1}
+          ]
+        }
+      },
+      {
+        "quote": "Projekt ma ustawione 4 obrysy na wszystkich płytach.",
+        "expect": {"walls": 4}
+      },
+      {
+        "quote": "Zalecane PETG, dysza 0,4 mm, warstwa 0,2 mm, 4 obrysy, bez podpór.",
+        "expect": {"filament": "PETG", "nozzle_mm": 0.4, "layer_height_mm": 0.2, "supports": false}
+      }
+    ]
+  },
+  "lego/11206/11206-motorcycle-stand.3mf": {
+    "guide": "lego/11206/README.md",
+    "statements": [],
+    "reason": "the guide says this project was saved separately from the slice it describes"
+  },
+  "lego/11380/11380-wall-mount-A1-mini.3mf": {
+    "guide": "lego/11380/README.md",
+    "statements": [
+      {
+        "quote": "for the complete **six-plate Bambu A1 mini project**",
+        "expect": {"printer": "Bambu Lab A1 mini"}
+      },
+      {
+        "quote": "Plate 1 contains the front and rear wheel stands; plate 2 contains four rail halves; plates 3–6 each contain one wall arm and one extension.",
+        "expect": {
+          "plates": [
+            {"front stand": 1, "rear stand": 1},
+            {"front rail left": 1, "front rail right": 1, "rear rail left": 1, "rear rail right": 1},
+            {"wall arm rear 1": 1, "extension rear 1": 1},
+            {"wall arm rear 2": 1, "extension rear 2": 1},
+            {"wall arm front 1": 1, "extension front 1": 1},
+            {"wall arm front 2": 1, "extension front 2": 1}
+          ]
+        }
+      },
+      {
+        "quote": "6 wall loops and 35% gyroid infill",
+        "expect": {"walls": 6, "infill": "35%", "infill_pattern": "gyroid"}
+      }
+    ]
+  },
+  "lego/11380/prototypes/11380-all-parts-A1-mini.3mf": {
+    "guide": "lego/11380/prototypes/previous-README.md",
+    "statements": [
+      {
+        "quote": "contains all six physical pieces on six separate A1 mini plates: front stand, rear stand, two front rail halves and two rear rail halves.",
+        "expect": {
+          "plates": [
+            {"front stand": 1},
+            {"rear stand": 1},
+            {"front rail left": 1},
+            {"front rail right": 1},
+            {"rear rail left": 1},
+            {"rear rail right": 1}
+          ]
+        }
+      },
+      {
+        "quote": "It uses the A1 mini 0.4 mm nozzle, 0.28 mm Extra Draft process and enabled supports.",
+        "expect": {
+          "printer": "Bambu Lab A1 mini",
+          "nozzle_mm": 0.4,
+          "layer_height_mm": 0.28,
+          "supports": true
+        }
+      }
+    ]
+  },
+  "lego/11380/prototypes/11380-user-edited-20261221.3mf": {
+    "guide": "lego/11380/prototypes/HISTORY.md",
+    "statements": [],
+    "reason": "archived copy; no guide states its settings"
+  },
+  "lego/11380/prototypes/11380-wall-mount-14-plates-A1-mini.3mf": {
+    "guide": "lego/11380/prototypes/HISTORY.md",
+    "statements": [],
+    "reason": "archived copy; no guide states its settings"
+  },
+  "lego/11380/source/auto-oriented-layout.3mf": {
+    "guide": "lego/11380/README.md",
+    "statements": [],
+    "reason": "layout template; its guide states no settings for it"
+  },
+  "tl-mr100/TL-MR100-A1.3mf": {
+    "guide": "tl-mr100/README.md",
+    "statements": [
+      {
+        "quote": "[Two-plate A1 project](TL-MR100-A1.3mf)",
+        "expect": {"printer": "Bambu Lab A1", "plates": [{"tray": 1}, {"lid": 1}]}
+      },
+      {
+        "quote": "with the included A1 PLA settings, 0.4 mm nozzle, 0.28 mm layers, two walls and no supports",
+        "expect": {
+          "filament": "PLA",
+          "nozzle_mm": 0.4,
+          "layer_height_mm": 0.28,
+          "walls": 2,
+          "supports": false
+        }
+      }
+    ]
+  },
+  "tl-mr100/TL-MR100-lid-A1-mini.3mf": {
+    "guide": "tl-mr100/README.md",
+    "statements": [
+      {
+        "quote": "All four parts share one plate.",
+        "expect": {
+          "printer": "Bambu Lab A1 mini",
+          "plates": [{"mini-left": 1, "mini-right": 1, "mini-antenna": 1, "mini-rear": 1}]
+        }
+      },
+      {
+        "quote": "42.3 g of PLA on the mini with a 0.4 mm nozzle",
+        "expect": {"filament": "PLA", "nozzle_mm": 0.4}
+      }
+    ]
+  }
+}

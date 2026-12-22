@@ -10,3 +10,7 @@
 | Open-book display | [A1 mini split project and assembly](book-display/README.md) · 35 mm depth: [A1 project](book-display/open-book-ledge-210w-35d-A1.3mf) · [STL](book-display/open-book-ledge-210w-35d.stl) · [source](book-display/open-book-ledge-210w-35d.scad). Deep version: [A1 project](book-display/open-book-480x312-ledge-a1-deep-A1.3mf) · [STL](book-display/open-book-480x312-ledge-a1-deep.stl) · [source](book-display/open-book-480x312-ledge-a1-deep.scad). [Previous prototypes](book-display/previous-prototypes/) |
 
 Run `make lego-set SET_ID=10781` to create or locate a LEGO set folder.
+
+Run `make check-prints` to check that every STL mesh is closed and that every 3MF project follows the layout rules in [AGENTS.md](AGENTS.md) and matches its guide. It needs only Python 3.9 or later, takes under a minute, and never changes a file. To check one project, pass its folder to `python3 shared/utilities/check-print-files.py`.
+
+What each guide states is recorded in [print-expectations.json](shared/utilities/print-expectations.json), next to a quote from the guide. Add an entry for each new 3MF project, and update it when the guide changes. Auto Orient, slicing and support needs still have to be checked in Bambu Studio.
