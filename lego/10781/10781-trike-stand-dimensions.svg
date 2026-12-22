@@ -1,0 +1,47 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 900 660" font-family="Arial, Helvetica, sans-serif" fill="#18324a">
+<defs>
+<marker id="a" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="8" markerHeight="8" orient="auto-start-reverse"><path d="M0 0 10 5 0 10z" fill="#c4541f"/></marker>
+</defs>
+<rect width="900" height="660" fill="#f5f7fa"/>
+<text x="40" y="44" font-size="26" font-weight="700">LEGO 10781 trike stand, top view</text>
+<text x="40" y="72" font-size="17">Dimensions in millimeters. Dashed outlines show the nominal 14 mm wide tires.</text>
+<!-- Scale 5 units/mm. Model origin (rear axle, centerline) at 270,325. -->
+<g transform="translate(270 325) scale(5 -5)">
+<rect x="-22" y="-43" width="108" height="86" fill="#7db4dc" stroke="#285f86" stroke-width=".4"/>
+<g fill="#4f91c2" stroke="#285f86" stroke-width=".3">
+<rect x="48" y="-13" width="32" height="26"/>
+<rect x="-16" y="9" width="32" height="28"/>
+<rect x="-16" y="-37" width="32" height="28"/>
+</g>
+<g fill="#2f6f9f" stroke="#285f86" stroke-width=".3">
+<rect x="57" y="-9" width="14" height="18"/>
+<rect x="-7" y="13" width="14" height="20"/>
+<rect x="-7" y="-33" width="14" height="20"/>
+</g>
+<g fill="none" stroke="#fff" stroke-width=".5" stroke-dasharray="1.6 1.1">
+<rect x="52" y="-7" width="24" height="14"/>
+<rect x="-15.2" y="16" width="30.4" height="14"/>
+<rect x="-15.2" y="-30" width="30.4" height="14"/>
+</g>
+</g>
+<g stroke="#c4541f" stroke-width="2" fill="none">
+<path stroke-dasharray="6 5" stroke-width="1.5" d="M270 325V575M590 325V575M270 210H120M270 440H120"/>
+<path marker-start="url(#a)" marker-end="url(#a)" d="M270 570H590"/>
+<path marker-start="url(#a)" marker-end="url(#a)" d="M130 210V440"/>
+<path marker-start="url(#a)" marker-end="url(#a)" d="M160 610H700"/>
+<path marker-start="url(#a)" marker-end="url(#a)" d="M740 110V540"/>
+</g>
+<g font-size="18" font-weight="700" fill="#a8430f">
+<text x="430" y="562" text-anchor="middle">64 wheelbase</text>
+<text x="430" y="635" text-anchor="middle">108</text>
+<text x="752" y="331">86</text>
+<text transform="translate(120 325) rotate(-90)" text-anchor="middle">46 rear track</text>
+</g>
+<g font-size="17">
+<text x="590" y="250" text-anchor="middle" font-weight="700">Front tire</text>
+<text x="360" y="215" font-weight="700">Rear tire</text>
+<text x="360" y="446" font-weight="700">Rear tire</text>
+<text x="752" y="420">Base 7 thick</text>
+<text x="752" y="446">Pockets 4 deep</text>
+</g>
+</svg>

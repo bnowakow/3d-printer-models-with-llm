@@ -2,6 +2,10 @@
 
 A one-piece stand for Miles Morales: Spider-Man’s Techno Trike. Three flared pockets locate the front tire and the two rear tires.
 
+![LEGO 10781 stand with one front and two rear tire pockets](../../images/lego-10781-stand.png)
+
+![Top view with the wheelbase, rear track, base size and tire positions](10781-trike-stand-dimensions.svg)
+
 - [Editable Python source](10781-trike-stand.py)
 - [STL](10781-trike-stand.stl)
 - [3MF mesh](10781-trike-stand.3mf)

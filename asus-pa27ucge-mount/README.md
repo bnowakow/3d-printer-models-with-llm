@@ -2,6 +2,10 @@
 
 This two-piece print fits over the top of the factory PA27UCGE stand pillar. It holds two Baseus 5-in-1 USB-C hubs, provides five cable strap loops, and supports a removable webcam pole.
 
+![Collar with the straight webcam pole fitted and the bent pole beside it](../images/asus-pa27ucge-mount.png)
+
+![Labelled parts: pole socket, cable strap loops, hub holders, and the straight and bent webcam poles](PA27UCGE-assembly.png)
+
 ## Current models
 
 | File | Part |
