@@ -1,4 +1,4 @@
-.PHONY: help codex-commit claude-commit install-skills lego-set
+.PHONY: help codex-commit claude-commit install-skills lego-set check-prints test-check-prints
 
 .DEFAULT_GOAL := help
 
@@ -12,6 +12,8 @@ help:
 	@echo "  claude-commit         Commit staged changes with Claude, and optionally push"
 	@echo "  install-skills        Link repository skills for Codex and Claude Code"
 	@echo "  lego-set SET_ID=11206 Create or locate a set directory under lego/"
+	@echo "  check-prints          Check STL meshes, and 3MF projects against their guides"
+	@echo "  test-check-prints     Test the print file checker"
 
 export SET_ID
 
@@ -31,3 +33,9 @@ codex-commit:
 # Same flow as codex-commit, with Claude Code writing the message and resolving pull conflicts.
 claude-commit:
 	shared/utilities/claude-commit.sh
+
+check-prints:
+	@python3 shared/utilities/check-print-files.py
+
+test-check-prints:
+	python3 shared/utilities/test_check_print_files.py
