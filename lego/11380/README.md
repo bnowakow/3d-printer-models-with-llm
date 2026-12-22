@@ -17,13 +17,31 @@ The wheel center plane is designed to sit about **100 mm from the wall**, estima
 
 ## Assembly
 
-Use the [picture-led sequence](11380-wall-assembly.svg), [3D stand-to-arm view](11380-wall-stand-assembly-3d.svg), [arm hole map](11380-arm-to-stand-holes.svg), and [rail hole map](11380-rail-to-stand-holes.svg).
+The flat base and axle uprights are one printed wheel stand. The two wall arms sit **beneath** that base:
+
+![Exploded and assembled 3D views of one wheel stand on two wall arms](11380-wall-stand-assembly-3d.svg)
+
+[Open the stand-to-arm diagram full size](11380-wall-stand-assembly-3d.svg).
 
 1. Make four identical arm pairs. Overlap each arm and extension by 40 mm; align and bolt their **three** lap holes.
 2. Put two arm pairs **under** each wheel stand base, one at each edge of its 80 mm depth. Align the two stand attachment holes in each pair with the four base pilots. The rear closed oval faces the room/crank side.
 3. Position the stands 360 mm axle-center to axle-center. Put a rear and front rail half along each outer edge. The rear rail attaches at the rear stand's forward row (local y=70 mm); the front rail attaches at the front stand's rearward row (local y=10 mm). Their 30 mm half-laps meet between the stands.
 4. At each rail end, bolt through **rail → stand base → arm**. At the other four stand corners, bolt through **stand base → arm**. Bolt each rail half-lap at both of its aligned holes. Use washers and locknuts, not threads cut into printed plastic.
 5. Hold the frame level against the wall, mark the four holes in each flange (16 wall fixings total), and use anchors chosen for the actual wall. Support the bike independently during the first fit, wheel-turn and full pedal-turn checks.
+
+### Which holes to use
+
+**Arm pairs under each stand:** Orange holes fasten the stand base to the arms. The rails share one row at each stand.
+
+![Top-view hole map for wall arms beneath front and rear wheel stand bases](11380-arm-to-stand-holes.svg)
+
+**Rails from rear to front:** Orange holes share the stand/arm bolts; dark holes fasten the two rail half-laps.
+
+![Top-view hole map for the rails and their half-laps](11380-rail-to-stand-holes.svg)
+
+**Complete picture-led sequence:**
+
+![Five-step wall mount assembly guide](11380-wall-assembly.svg)
 
 ### Bolt lengths after the through-hole change
 
