@@ -1,0 +1,27 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="700" height="500" viewBox="0 0 700 500"><style>text{font:15px sans-serif;fill:#282522}.title{font:bold 23px sans-serif}.dim{font:bold 13px sans-serif}</style><rect width="700" height="500" fill="#faf8f3"/><g transform="translate(35,0)">
+ <text x="0" y="32" class="title">Pot only</text>
+ <text x="0" y="55">Black pot, brown stand removed</text>
+ <rect x="0" y="130" width="222.0" height="179.07999999999998" rx="3" fill="#d9d4c9" stroke="#292521" stroke-width="2"/>
+ <rect x="0" y="130" width="222.0" height="14.8" fill="#535d65"/>
+ <rect x="11.84" y="144.8" width="198.32" height="153.92" fill="#f2eee5" stroke="#a8794e" stroke-dasharray="6 4"/>
+ <rect x="0" y="298.71999999999997" width="222.0" height="10.36" fill="#8f5b39"/>
+ <rect x="0" y="144.8" width="11.84" height="153.92" fill="#8f5b39"/>
+ <rect x="210.16" y="144.8" width="11.84" height="153.92" fill="#8f5b39"/>
+ <text x="111.0" y="219.54" text-anchor="middle" class="dim">fit area 134 × 104 mm*</text>
+ <text x="111.0" y="333.08" text-anchor="middle">outer width 150 mm</text>
+ <text x="111.0" y="353.08" text-anchor="middle">wall → front 121 mm</text>
+ <text x="0" y="117">WALL / 4 × Ø5.4 mm holes</text>
+ </g><g transform="translate(355,0)">
+ <text x="0" y="32" class="title">Complete set</text>
+ <text x="0" y="55">Black pot on brown LEGO stand</text>
+ <rect x="0" y="130" width="260.48" height="220.52" rx="3" fill="#d9d4c9" stroke="#292521" stroke-width="2"/>
+ <rect x="0" y="130" width="260.48" height="14.8" fill="#535d65"/>
+ <rect x="11.84" y="144.8" width="236.8" height="195.35999999999999" fill="#f2eee5" stroke="#a8794e" stroke-dasharray="6 4"/>
+ <rect x="0" y="340.15999999999997" width="260.48" height="10.36" fill="#8f5b39"/>
+ <rect x="0" y="144.8" width="11.84" height="195.35999999999999" fill="#8f5b39"/>
+ <rect x="248.64000000000001" y="144.8" width="11.84" height="195.35999999999999" fill="#8f5b39"/>
+ <text x="130.24" y="240.26" text-anchor="middle" class="dim">fit area 160 × 132 mm*</text>
+ <text x="130.24" y="374.52" text-anchor="middle">outer width 176 mm</text>
+ <text x="130.24" y="394.52" text-anchor="middle">wall → front 149 mm</text>
+ <text x="0" y="117">WALL / 4 × Ø5.4 mm holes</text>
+ </g><text x="35" y="462">* Estimated fit envelope. Measure the actual pot and assembled brown base before mounting.</text><text x="35" y="483">Front and side lips: 5 mm high. Shelf top: 56 mm above the bottom of the wall flange.</text></svg>
