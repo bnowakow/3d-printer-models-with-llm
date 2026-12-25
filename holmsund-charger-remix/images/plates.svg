@@ -1,0 +1,18 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="900" height="510" viewBox="0 0 900 510">
+<rect width="900" height="510" fill="#f7f9fb"/>
+<g font-family="Arial,sans-serif" fill="#1c3345">
+<text x="30" y="38" font-size="24" font-weight="bold">A1 mini · two 180 × 180 mm plates</text>
+<text x="47" y="78" font-size="18">Plate 1 · core + downward fin</text>
+<text x="500" y="78" font-size="18">Plate 2 · three wall contacts</text>
+<rect x="48" y="100" width="360" height="360" fill="white" stroke="#708494" stroke-width="3"/>
+<rect x="492" y="100" width="360" height="360" fill="white" stroke="#708494" stroke-width="3"/>
+<path d="M150 186 H374 V422 H150 Z" fill="#2976a6" stroke="#174568" stroke-width="2"/>
+<text x="195" y="286" fill="white" font-size="19">charger core</text>
+<path d="M176 139 H320 V181 H176 Z" fill="#6ab4d6" stroke="#174568" stroke-width="2"/>
+<text x="185" y="167" font-size="15">downward fin</text>
+<rect x="593" y="220" width="18" height="120" fill="#7ac5bf" stroke="#176a65" stroke-width="2"/>
+<rect x="693" y="220" width="18" height="120" fill="#6ab4d6" stroke="#174568" stroke-width="2"/>
+<rect x="793" y="220" width="18" height="120" fill="#7ac5bf" stroke="#176a65" stroke-width="2"/>
+<text x="575" y="370" font-size="15">left</text><text x="679" y="370" font-size="15">wall</text><text x="776" y="370" font-size="15">right</text>
+<text x="48" y="488" font-size="14">Footprints from saved 3MF placements; all dimensions in mm. Views are schematic.</text>
+</g></svg>

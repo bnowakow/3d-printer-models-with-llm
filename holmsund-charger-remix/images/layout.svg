@@ -1,0 +1,30 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1100" height="720" viewBox="0 0 1100 720">
+<defs><marker id="arrow" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse"><path d="M0 0 L10 5 L0 10 Z" fill="#a04427"/></marker></defs>
+<rect width="1100" height="720" fill="#f7f9fb"/>
+<g font-family="Arial,sans-serif" fill="#1c3345">
+<text x="35" y="42" font-size="25" font-weight="bold">HOLMSUND modular charger holder — assembly concept (mm)</text>
+<text x="35" y="75" font-size="17">TOP VIEW · wall above, people below</text>
+<rect x="55" y="100" width="990" height="16" fill="#a7aab0"/><text x="465" y="98" font-size="15">wall</text>
+<rect x="280" y="295" width="550" height="165" rx="25" fill="#d5dce1"/><text x="425" y="440" font-size="17">padded sofa back, about 150–160 wide</text>
+<rect x="485" y="273" width="150" height="125" rx="8" fill="#2976a6" stroke="#174568" stroke-width="3"/>
+<text x="505" y="337" fill="white" font-size="17">charger core</text>
+<path d="M545 273 V132 H575 V273" fill="#6ab4d6" stroke="#174568" stroke-width="3"/>
+<text x="584" y="196" font-size="16">60 wall fin</text>
+<path d="M510 273 V132 H530 V273 M590 273 V132 H610 V273" fill="#7ac5bf" stroke="#176a65" stroke-width="3"/>
+<text x="280" y="187" font-size="16">left brace</text><text x="770" y="187" font-size="16">right brace</text>
+<text x="842" y="310" font-size="16">Five sockets:</text><text x="842" y="338" font-size="15">four under shell</text><text x="842" y="365" font-size="15">one on roof</text>
+<text x="705" y="487" font-size="17" fill="#a04427">People side: no sockets or projecting parts</text>
+<path d="M950 116 V273 M941 116 H959 M941 273 H959" stroke="#263c4b" stroke-width="2"/><text x="965" y="205" font-size="15">60 reach</text>
+<text x="35" y="535" font-size="17">SIDE VIEW · socket array below shell, away from charger opening</text>
+<rect x="470" y="555" width="225" height="95" rx="7" fill="#2976a6" stroke="#174568" stroke-width="3"/>
+<rect x="490" y="650" width="28" height="17" fill="none" stroke="#e88a31" stroke-width="4"/>
+<rect x="540" y="650" width="28" height="17" fill="none" stroke="#e88a31" stroke-width="4"/>
+<rect x="590" y="650" width="28" height="17" fill="none" stroke="#e88a31" stroke-width="4"/>
+<rect x="640" y="650" width="28" height="17" fill="none" stroke="#e88a31" stroke-width="4"/>
+<rect x="590" y="538" width="28" height="17" fill="none" stroke="#e88a31" stroke-width="4"/>
+<path d="M500 667 V702 H510 V667" fill="#6ab4d6" stroke="#174568" stroke-width="3"/>
+<text x="715" y="580" font-size="16">9 × 7 tongue, friction fit</text>
+<text x="715" y="610" font-size="16">No sockets on either narrow end</text>
+<path d="M720 635 H480" stroke="#a04427" stroke-width="4" marker-end="url(#arrow)"/>
+<text x="715" y="660" font-size="16" fill="#a04427">charger slides into original opening</text>
+</g></svg>

@@ -1,18 +1,88 @@
 {
+  "samsung-t7-macbook-holder/t7-magnetic-holder-A1-mini.3mf": {
+    "guide": "samsung-t7-macbook-holder/README.md",
+    "statements": [
+      {
+        "quote": "It is set up for the Bambu Lab A1 mini with a 0.4 mm nozzle, 0.2 mm layers, 3 walls, 25% infill, PLA and no supports.",
+        "expect": {
+          "printer": "Bambu Lab A1 mini",
+          "nozzle_mm": 0.4,
+          "layer_height_mm": 0.2,
+          "walls": 3,
+          "infill": "25%",
+          "filament": "PLA",
+          "supports": false
+        }
+      },
+      {
+        "quote": "**Plate 1** has the holder and the cable cap.",
+        "expect": {
+          "plates": [
+            {
+              "t7-magnetic-holder.stl": 1,
+              "t7-cable-cap.stl": 1
+            },
+            {
+              "magnet-fit-test.stl": 1
+            }
+          ]
+        }
+      }
+    ]
+  },
+  "holmsund-charger-remix/holmsund-charger-A1-mini.3mf": {
+    "guide": "holmsund-charger-remix/README.md",
+    "statements": [
+      {
+        "quote": "Its **two A1 mini plates** contain one each of the five parts below",
+        "expect": {
+          "printer": "Bambu Lab A1 mini",
+          "plates": [
+            {
+              "charger-core-with-sockets.stl": 1,
+              "down-fin-78mm-upper.stl": 1
+            },
+            {
+              "side-brace-left-60mm.stl": 1,
+              "side-brace-right-60mm.stl": 1,
+              "wall-fin-60mm.stl": 1
+            }
+          ]
+        }
+      },
+      {
+        "quote": "The 0.4 mm nozzle, 0.28 mm Extra Draft PLA Basic profile and tree supports are saved.",
+        "expect": {
+          "filament": "PLA",
+          "nozzle_mm": 0.4,
+          "layer_height_mm": 0.28,
+          "supports": true
+        }
+      }
+    ]
+  },
   "asus-pa27ucge-mount/PA27UCGE-A1.3mf": {
     "guide": "asus-pa27ucge-mount/README.md",
     "statements": [
       {
         "quote": "The target printer is the Bambu Lab A1.",
-        "expect": {"printer": "Bambu Lab A1"}
+        "expect": {
+          "printer": "Bambu Lab A1"
+        }
       },
       {
         "quote": "includes the bent pole on plate 3",
         "expect": {
           "plates": [
-            {"PA27UCGE-140mm-5-loops-pole-socket.stl": 1},
-            {"PA27UCGE-180mm-webcam-pole-clean-hole.stl": 1},
-            {"PA27UCGE-180mm-webcam-pole-90deg-50mm.stl": 1}
+            {
+              "PA27UCGE-140mm-5-loops-pole-socket.stl": 1
+            },
+            {
+              "PA27UCGE-180mm-webcam-pole-clean-hole.stl": 1
+            },
+            {
+              "PA27UCGE-180mm-webcam-pole-90deg-50mm.stl": 1
+            }
           ]
         }
       }
@@ -23,7 +93,9 @@
     "statements": [
       {
         "quote": "[deep A1 version](open-book-480x312-ledge-a1-deep-A1.3mf)",
-        "expect": {"printer": "Bambu Lab A1"}
+        "expect": {
+          "printer": "Bambu Lab A1"
+        }
       }
     ]
   },
@@ -32,11 +104,23 @@
     "statements": [
       {
         "quote": "Open [the A1 mini project](open-book-ledge-210w-35d-A1-mini.3mf).",
-        "expect": {"printer": "Bambu Lab A1 mini"}
+        "expect": {
+          "printer": "Bambu Lab A1 mini"
+        }
       },
       {
         "quote": "Plate 1 contains the left half and three connector pins; plate 2 contains the right half.",
-        "expect": {"plates": [{"left": 1, "pin": 3}, {"right": 1}]}
+        "expect": {
+          "plates": [
+            {
+              "left": 1,
+              "pin": 3
+            },
+            {
+              "right": 1
+            }
+          ]
+        }
       }
     ]
   },
@@ -45,7 +129,14 @@
     "statements": [
       {
         "quote": "The original one-piece [A1 version](open-book-ledge-210w-35d-A1.3mf)",
-        "expect": {"printer": "Bambu Lab A1", "plates": [{"open-book-ledge-210w-35d": 1}]}
+        "expect": {
+          "printer": "Bambu Lab A1",
+          "plates": [
+            {
+              "open-book-ledge-210w-35d": 1
+            }
+          ]
+        }
       }
     ]
   },
@@ -54,7 +145,9 @@
     "statements": [
       {
         "quote": "[Projekt Bambu Lab A1](command-hooks-A1.3mf)",
-        "expect": {"printer": "Bambu Lab A1"}
+        "expect": {
+          "printer": "Bambu Lab A1"
+        }
       },
       {
         "quote": "Płyta 1 zawiera cztery rozmiary. Płyty 2–5 zawierają po jednym haczyku w kolejności Mini, S, M i L.",
@@ -66,20 +159,35 @@
               "command-hook-medium.stl": 1,
               "command-hook-large.stl": 1
             },
-            {"command-hook-mini.stl": 1},
-            {"command-hook-small.stl": 1},
-            {"command-hook-medium.stl": 1},
-            {"command-hook-large.stl": 1}
+            {
+              "command-hook-mini.stl": 1
+            },
+            {
+              "command-hook-small.stl": 1
+            },
+            {
+              "command-hook-medium.stl": 1
+            },
+            {
+              "command-hook-large.stl": 1
+            }
           ]
         }
       },
       {
         "quote": "Projekt ma ustawione 4 obrysy na wszystkich płytach.",
-        "expect": {"walls": 4}
+        "expect": {
+          "walls": 4
+        }
       },
       {
         "quote": "Zalecane PETG, dysza 0,4 mm, warstwa 0,2 mm, 4 obrysy, bez podpór.",
-        "expect": {"filament": "PETG", "nozzle_mm": 0.4, "layer_height_mm": 0.2, "supports": false}
+        "expect": {
+          "filament": "PETG",
+          "nozzle_mm": 0.4,
+          "layer_height_mm": 0.2,
+          "supports": false
+        }
       }
     ]
   },
@@ -93,24 +201,50 @@
     "statements": [
       {
         "quote": "for the complete **six-plate Bambu A1 mini project**",
-        "expect": {"printer": "Bambu Lab A1 mini"}
+        "expect": {
+          "printer": "Bambu Lab A1 mini"
+        }
       },
       {
         "quote": "Plate 1 contains the front and rear wheel stands; plate 2 contains four rail halves; plates 3–6 each contain one wall arm and one extension.",
         "expect": {
           "plates": [
-            {"front stand": 1, "rear stand": 1},
-            {"front rail left": 1, "front rail right": 1, "rear rail left": 1, "rear rail right": 1},
-            {"wall arm rear 1": 1, "extension rear 1": 1},
-            {"wall arm rear 2": 1, "extension rear 2": 1},
-            {"wall arm front 1": 1, "extension front 1": 1},
-            {"wall arm front 2": 1, "extension front 2": 1}
+            {
+              "front stand": 1,
+              "rear stand": 1
+            },
+            {
+              "front rail left": 1,
+              "front rail right": 1,
+              "rear rail left": 1,
+              "rear rail right": 1
+            },
+            {
+              "wall arm rear 1": 1,
+              "extension rear 1": 1
+            },
+            {
+              "wall arm rear 2": 1,
+              "extension rear 2": 1
+            },
+            {
+              "wall arm front 1": 1,
+              "extension front 1": 1
+            },
+            {
+              "wall arm front 2": 1,
+              "extension front 2": 1
+            }
           ]
         }
       },
       {
         "quote": "6 wall loops and 35% gyroid infill",
-        "expect": {"walls": 6, "infill": "35%", "infill_pattern": "gyroid"}
+        "expect": {
+          "walls": 6,
+          "infill": "35%",
+          "infill_pattern": "gyroid"
+        }
       }
     ]
   },
@@ -121,12 +255,24 @@
         "quote": "contains all six physical pieces on six separate A1 mini plates: front stand, rear stand, two front rail halves and two rear rail halves.",
         "expect": {
           "plates": [
-            {"front stand": 1},
-            {"rear stand": 1},
-            {"front rail left": 1},
-            {"front rail right": 1},
-            {"rear rail left": 1},
-            {"rear rail right": 1}
+            {
+              "front stand": 1
+            },
+            {
+              "rear stand": 1
+            },
+            {
+              "front rail left": 1
+            },
+            {
+              "front rail right": 1
+            },
+            {
+              "rear rail left": 1
+            },
+            {
+              "rear rail right": 1
+            }
           ]
         }
       },
@@ -161,7 +307,17 @@
     "statements": [
       {
         "quote": "[Two-plate A1 project](TL-MR100-A1.3mf)",
-        "expect": {"printer": "Bambu Lab A1", "plates": [{"tray": 1}, {"lid": 1}]}
+        "expect": {
+          "printer": "Bambu Lab A1",
+          "plates": [
+            {
+              "tray": 1
+            },
+            {
+              "lid": 1
+            }
+          ]
+        }
       },
       {
         "quote": "with the included A1 PLA settings, 0.4 mm nozzle, 0.28 mm layers, two walls and no supports",
@@ -182,12 +338,22 @@
         "quote": "All four parts share one plate.",
         "expect": {
           "printer": "Bambu Lab A1 mini",
-          "plates": [{"mini-left": 1, "mini-right": 1, "mini-antenna": 1, "mini-rear": 1}]
+          "plates": [
+            {
+              "mini-left": 1,
+              "mini-right": 1,
+              "mini-antenna": 1,
+              "mini-rear": 1
+            }
+          ]
         }
       },
       {
         "quote": "42.3 g of PLA on the mini with a 0.4 mm nozzle",
-        "expect": {"filament": "PLA", "nozzle_mm": 0.4}
+        "expect": {
+          "filament": "PLA",
+          "nozzle_mm": 0.4
+        }
       }
     ]
   }
