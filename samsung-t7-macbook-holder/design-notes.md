@@ -29,6 +29,8 @@ Background and decisions from the planning conversation of 25 December 2026.
 - **Pocket:** 0.2 mm wider than the magnet and 0.4 mm deeper. The marked pause layer is the last open one, so the magnet goes in before sealing whether a slicer pauses before or after the marked layer.
 - **Roof 1.0 mm:** five layers between magnet and drive.
 - **Polarity matters now.** The spots in the lid may themselves be magnets, so each magnet has to go in the way it settled on the lid.
+- **A separate 25 × 4.5 mm version** for more grip. Those ring magnets settled about 96 mm apart and 10–11 mm from the edge, so they need their own spacing. One lands beyond the closed end. The base cannot grow past the open end instead, because the cable cap sits there.
+- **Two mirrored versions**, with the magnets on the right or on the left, so the cable can point either way on either side of the lid.
 - **No strap tabs:** one would stick out past the lid edge.
 - **Weak point:** sliding, not pulling straight off. A tugged cable is the most likely cause of a fall, so use a short, flexible one.
 - **Heat:** ordinary neodymium magnets start to weaken permanently at about 80 °C. PLA and TPU bed temperatures are safe. For PETG, keep the bed at the low end.
@@ -40,7 +42,7 @@ Prototype in PLA, then try TPU 95A. PLA softens at about 55–60 °C, so the fro
 For a TPU version:
 
 - Make the drive pocket about 0.5 mm smaller overall than the drive, so that it grips. The PLA pocket is RedWizard's original size, 57.8 × 8.8 mm.
-- Make the magnet pockets 0.1 mm tighter (`POCKET_D` in `make-holder.py`).
+- Make the magnet pockets 0.1 mm tighter (`clearance` in `make-holder.py`).
 - Use 4 or more walls and high infill around the pockets, or the magnets can peel off one at a time.
 - Super glue bonds poorly to many TPUs. The sealed roof holds the magnets once printed; the glue only keeps them down until then.
 - Print slowly with dry filament.

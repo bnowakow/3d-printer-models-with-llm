@@ -145,7 +145,7 @@
  "effect_plate_temp_initial_layer": [
   "55"
  ],
- "elefant_foot_compensation": "0.075",
+ "elefant_foot_compensation": "0",
  "embedding_wall_into_infill": "0",
  "enable_arc_fitting": "1",
  "enable_circle_compensation": "0",
