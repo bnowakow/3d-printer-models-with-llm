@@ -7,6 +7,7 @@ from datetime import date
 from pathlib import Path
 from zipfile import ZIP_DEFLATED, ZipFile
 import importlib.util
+import json
 import math
 
 import trimesh
@@ -16,6 +17,7 @@ spec = importlib.util.spec_from_file_location("holder", ROOT / "make-holder.py")
 holder = importlib.util.module_from_spec(spec)
 spec.loader.exec_module(holder)
 
+SETTINGS = ROOT / "print-settings-A1-mini.json"   # as saved from Bambu Studio
 PROJECT = "t7-two-part-holder-A1-mini.3mf"
 # Plate title, whether it pauses for magnets, and its STLs with their centres (mm).
 PLATES = [
@@ -32,7 +34,7 @@ HEAD = (f'<model unit="millimeter" xml:lang="en-US" xmlns="{CORE}" '
 MODEL_REL = "http://schemas.microsoft.com/3dmanufacturing/2013/01/3dmodel"
 RELS = "http://schemas.openxmlformats.org/package/2006/relationships"
 
-def pack():
+def pack(**overrides):
     assert abs(holder.PAUSE_BASE - holder.PAUSE_HOLDER) < 1e-6, "parts that share a plate need one pause height"
     pause_top = f"{holder.PAUSE_BASE:.1f}"
     files, resources, items, objects, rels = {}, "", "", "", ""
@@ -109,15 +111,17 @@ def pack():
         ' <Default Extension="model" ContentType="application/vnd.ms-package.3dmanufacturing-3dmodel+xml"/>\n'
         ' <Default Extension="png" ContentType="image/png"/>\n</Types>\n')
     files["Metadata/model_settings.config"] = f"{XML}<config>\n{objects}{plates}</config>\n"
-    files["Metadata/project_settings.config"] = (ROOT / "not-working/source/print-settings-A1-mini.json").read_text()
-    files["Metadata/custom_gcode_per_layer.xml"] = (
-        f'<?xml version="1.0" encoding="utf-8"?>\n<custom_gcodes_per_layer>\n{pauses}</custom_gcodes_per_layer>\n')
+    files["Metadata/project_settings.config"] = json.dumps(json.loads(SETTINGS.read_text()) | overrides, indent=1)
+    if pauses:
+        files["Metadata/custom_gcode_per_layer.xml"] = (
+            f'<?xml version="1.0" encoding="utf-8"?>\n<custom_gcodes_per_layer>\n{pauses}</custom_gcodes_per_layer>\n')
 
     out = ROOT / PROJECT
     with ZipFile(out, "w", ZIP_DEFLATED) as z:
         for name in ["[Content_Types].xml"] + [n for n in files if n != "[Content_Types].xml"]:
             z.writestr(name, files[name])
-    print(f"{out.name}: {len(PLATES)} plates, pause on the layer that ends at {pause_top} mm")
+    paused = sum(pause for _, pause, _ in PLATES)
+    print(f"{out.name}: {len(PLATES)} plate(s), {paused} with a pause at {pause_top} mm")
 
 
 if __name__ == "__main__":
