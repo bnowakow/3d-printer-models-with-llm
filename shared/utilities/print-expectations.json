@@ -1,4 +1,39 @@
 {
+  "samsung-t7-macbook-holder/t7-two-part-holder-A1-mini.3mf": {
+    "guide": "samsung-t7-macbook-holder/README.md",
+    "statements": [
+      {
+        "quote": "It is set up for the Bambu Lab A1 mini with a 0.4 mm nozzle, 0.2 mm layers, 3 walls, 25% infill, PLA and no supports.",
+        "expect": {
+          "printer": "Bambu Lab A1 mini",
+          "nozzle_mm": 0.4,
+          "layer_height_mm": 0.2,
+          "walls": 3,
+          "infill": "25%",
+          "filament": "PLA",
+          "supports": false
+        }
+      },
+      {
+        "quote": "- **Plate 1** has the base and the drive holder. One pause serves all eight magnets. - **Plate 2** has a small test pair: one magnet and one peg of each part. Print this first. - **Plate 3** has the cable cap.",
+        "expect": {
+          "plates": [
+            {
+              "t7-base.stl": 1,
+              "t7-drive-holder.stl": 1
+            },
+            {
+              "test-base.stl": 1,
+              "test-holder.stl": 1
+            },
+            {
+              "t7-cable-cap.stl": 1
+            }
+          ]
+        }
+      }
+    ]
+  },
   "samsung-t7-macbook-holder/not-working/t7-magnetic-holder-A1-mini.3mf": {
     "guide": "samsung-t7-macbook-holder/not-working/README.md",
     "statements": [
