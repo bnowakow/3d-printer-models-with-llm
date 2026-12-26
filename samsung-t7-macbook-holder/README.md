@@ -4,7 +4,7 @@ A two-part holder for the outside of a MacBook lid. A thin base stays on the lid
 
 The drive holder **modifies RedWizard's [Samsung T7 External Drive Case with Cable Holder](https://makerworld.com/en/models/183816-samsung-t7-external-drive-case-with-cable-holder)** (MakerWorld 183816), shared under **CC BY-NC-SA 4.0**: credit RedWizard, no commercial use, share alike. See [LICENSE.md](LICENSE.md).
 
-**Status: prototype, printed. The cable cap is too loose; tighter versions are being tested, see below.** An earlier design gripped the lid with magnets alone. It does not work and is kept in [`not-working/`](not-working/README.md).
+**Status: prototype, printed.** RedWizard's cable cap was too loose, so the cap is now 0.15 mm larger on every side. An earlier design gripped the lid with magnets alone. It does not work and is kept in [`not-working/`](not-working/README.md).
 
 | Assembled | Apart |
 | --- | --- |
@@ -13,6 +13,10 @@ The drive holder **modifies RedWizard's [Samsung T7 External Drive Case with Cab
 | Base, lid side | Drive holder, base side |
 | --- | --- |
 | ![Lid side of the base with two strips at each short end](images/base-lid-side.png) | ![Underside of the drive holder with four peg holes and two cooling slots](images/holder-base-side.png) |
+
+| Cable cap, drive side |
+| --- |
+| ![Cable cap with a tapered plug, a cable opening and one dot](images/cable-cap.png) |
 
 ## What you need
 
@@ -34,7 +38,7 @@ Open [t7-two-part-holder-A1-mini.3mf](t7-two-part-holder-A1-mini.3mf). It is set
 
 - **Plate 1** has the base and the drive holder. One pause serves all eight magnets.
 - **Plate 2** has a small test pair: one magnet and one peg of each part. Print this first.
-- **Plate 3** has the cable cap. It is RedWizard's cap, so one from an earlier print is the same. It is too loose in this open-front holder.
+- **Plate 3** has the cable cap. Its plug is 58.1 mm wide and has one dot on the end that faces the drive. A cap with one dot from the fit test is the same part.
 
 **Mark the magnets first.** Put all eight in one stack and mark the same face of each, for example the top one as you take them off. In every pocket, on both parts, the marked face goes **up**. The parts then attract. One magnet the wrong way round pushes its corner apart.
 
@@ -45,21 +49,7 @@ Open [t7-two-part-holder-A1-mini.3mf](t7-two-part-holder-A1-mini.3mf). It is set
 3. Press in one magnet at a time, marked face up, with a wooden or plastic tool. Each must sit below the surface.
 4. Let the glue set, then resume.
 
-## Tighter cable cap: fit test
-
-RedWizard's cap relies on friction in a closed case. This holder is open at the front, so the cap barely grips. [t7-cap-fit-test-A1-mini.3mf](t7-cap-fit-test-A1-mini.3mf) prints four tighter, full-size caps on one plate, without pauses. They fit a holder that is already printed.
-
-![Four cable caps with one to four dots on the inner end, the fourth with small ribs on its round ends](images/cap-fit-test.png)
-
-| Dots | Extra on every side | Plug width |
-| --- | --- | --- |
-| None (original) | 0 mm | 57.8 mm |
-| 1 | 0.15 mm | 58.1 mm |
-| 2 | 0.30 mm | 58.4 mm |
-| 3 | 0.45 mm | 58.7 mm |
-| 4 | 0.15 mm, plus 0.4 mm ribs on the round ends | 58.9 mm over the ribs |
-
-Try them in the order 1, 2, 4, 3, without the drive. Pick the first one that stays in when you shake the holder and tug lightly on a plugged-in cable. Stop if the side rails spread or turn white. The ribs on cap 4 flatten a little the first time, so push it in once and then judge it.
+If the cap is still loose or too tight on your printer, try the other sizes in [`prototypes/`](prototypes/README.md).
 
 ## Mount
 
@@ -83,9 +73,8 @@ Try them in the order 1, 2, 4, 3, without the drive. Pick the first one that sta
 | --- | --- |
 | [t7-base.stl](t7-base.stl) | Base with strip insets, pegs and four magnet pockets |
 | [t7-drive-holder.stl](t7-drive-holder.stl) | Drive holder with peg holes and four magnet pockets |
-| [t7-cable-cap.stl](t7-cable-cap.stl) | RedWizard's end cap, unchanged |
+| [t7-cable-cap.stl](t7-cable-cap.stl) | Cable cap: RedWizard's, 0.15 mm larger on every side of the plug |
 | [test-base.stl](test-base.stl), [test-holder.stl](test-holder.stl) | Test pair, with the same pockets, peg and hole as in the section above |
-| [cap-fit-1.stl](cap-fit-1.stl), [2](cap-fit-2.stl), [3](cap-fit-3.stl), [4](cap-fit-4.stl) | Tighter cable caps for the fit test |
-| [make-cap-test.py](make-cap-test.py) | Builds the tighter caps and their project |
+| [prototypes/](prototypes/README.md) | Cable cap fit test, with the sizes that were not chosen |
 | [make-holder.py](make-holder.py) | Builds the STLs from RedWizard's file in `not-working/source/` |
 | [make-3mf.py](make-3mf.py) | Builds the project and its pauses. It replaces changes saved from Bambu Studio |

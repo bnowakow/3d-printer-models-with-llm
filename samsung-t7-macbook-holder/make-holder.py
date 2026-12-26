@@ -15,7 +15,7 @@ import math
 
 import numpy as np
 import trimesh
-from shapely.geometry import LineString, box as rect
+from shapely.geometry import LineString, Point, box as rect
 
 ROOT = Path(__file__).resolve().parent
 SOURCE = ROOT / "not-working/source/Compact_Samsung_T7_Case_With_Loop_v2.3mf"
@@ -43,6 +43,13 @@ PEGS = [(x, y) for x in (-25, 25) for y in (-20, 20)]
 HOLDER_FLOOR, HOLDER_ROOF = 0.4, 0.6
 HOLDER_T = HOLDER_FLOOR + POCKET_H + HOLDER_ROOF
 HOLE_D, HOLE_H = PEG_D + 0.5, PEG_H + 0.3
+
+# Cable cap: added to RedWizard's plug on every side. Chosen from prototypes/.
+CAP_EXTRA = 0.15
+CAP_DOTS = 1             # dots on the end of the plug that faces the drive
+PLUG_Z = (2.6, 7.2)      # the plug, above the flange
+PLUG_HALF, PLUG_R = 24.5, 4.4   # original plug: 57.8 x 8.8 mm with round ends
+LEAD_IN = 1.4            # the plug tapers to its original size over this length
 
 # The last layer with open pockets carries the pause.
 PAUSE_BASE = BASE_FLOOR + POCKET_H
@@ -150,10 +157,35 @@ def holder_part():
     slots = [prism(rounded(SLOT_X[1] - SLOT_X[0], 2 * SLOT_Y, 1.5, s * sum(SLOT_X) / 2), -1, HOLDER_T + 1) for s in (-1, 1)]
     holder = cut(holder, *slots, *(disc(HOLE_D, -1, HOLE_H, x, y) for x, y in PEGS),
                  *(disc(POCKET_D, HOLDER_FLOOR, PAUSE_HOLDER, x, y) for x, y in MAGNETS))
-    # The cap is unchanged: only turned to the source's print orientation.
+    # RedWizard's cap, only turned to the source's print orientation.
     cap.apply_transform(trimesh.transformations.rotation_matrix(math.pi, [1, 0, 0]))
     cap.apply_translation([-cap.bounds.mean(0)[0], -cap.bounds.mean(0)[1], -cap.bounds[0][2]])
     return holder, cap
+
+
+def plug_outline(extra, ribs=0):
+    shape = LineString([(-PLUG_HALF, 0), (PLUG_HALF, 0)]).buffer(PLUG_R + extra, 64)
+    if ribs:   # three small ribs on each round end, where the rails grip
+        for side in (-1, 1):
+            for x, y in ((1, 0), (0.64, 0.77), (0.64, -0.77)):
+                tip = PLUG_R + extra + ribs - 0.5
+                shape = shape.union(Point(side * (PLUG_HALF + tip * x), tip * y).buffer(0.5, 16))
+    return shape
+
+
+def tighter_cap(cap, extra, ribs, dots):
+    """The cap with a larger plug, a tapered tip and dots that tell the sizes apart."""
+    def ring(shape, z0, z1):
+        return prism(shape.difference(plug_outline(-0.8)), z0, z1)
+
+    z0, z1 = PLUG_Z
+    parts = [ring(plug_outline(extra, ribs), z0 - 0.4, z1 - LEAD_IN)]
+    steps = 5
+    for k in range(steps):
+        f = 1 - (k + 1) / (steps + 1)
+        shape = plug_outline(extra * f, ribs * f if ribs * f > 0.05 else 0)
+        parts.append(ring(shape, z1 - LEAD_IN - 0.01, z1 - LEAD_IN * (1 - (k + 1) / steps)))
+    return cut(union(cap, *parts), *(disc(2, z1 - 0.6, z1 + 1, 12 + 3.5 * k) for k in range(dots)))
 
 
 def test_part():
@@ -168,6 +200,7 @@ def test_part():
 
 if __name__ == "__main__":
     holder, cap = holder_part()
+    cap = tighter_cap(cap, CAP_EXTRA, 0, CAP_DOTS)
     low, high = test_part()
     for name, mesh in (("t7-base", base_part()), ("t7-drive-holder", holder), ("t7-cable-cap", cap),
                        ("test-base", low), ("test-holder", high)):

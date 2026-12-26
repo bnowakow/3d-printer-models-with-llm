@@ -34,8 +34,8 @@
       }
     ]
   },
-  "samsung-t7-macbook-holder/t7-cap-fit-test-A1-mini.3mf": {
-    "guide": "samsung-t7-macbook-holder/README.md",
+  "samsung-t7-macbook-holder/prototypes/t7-cap-fit-test-A1-mini.3mf": {
+    "guide": "samsung-t7-macbook-holder/prototypes/README.md",
     "statements": [
       {
         "quote": "prints four tighter, full-size caps on one plate, without pauses.",
