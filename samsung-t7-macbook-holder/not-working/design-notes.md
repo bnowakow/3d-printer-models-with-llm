@@ -1,5 +1,7 @@
 # Design notes
 
+**Outcome: this design does not work and was set aside on 26 December 2026.** The notes below were written before that.
+
 Background and decisions from the planning conversation of 25 December 2026.
 
 ## Use
