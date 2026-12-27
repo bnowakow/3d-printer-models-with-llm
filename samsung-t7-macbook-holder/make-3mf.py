@@ -19,6 +19,9 @@ spec.loader.exec_module(holder)
 
 SETTINGS = ROOT / "print-settings-A1-mini.json"   # as saved from Bambu Studio
 PROJECT = "t7-two-part-holder-A1-mini.3mf"
+TITLE = "Two-part Samsung T7 holder for MacBook lids"
+DESCRIPTION = ("Remix of RedWizard's Samsung T7 External Drive Case with Cable Holder, "
+               "https://makerworld.com/en/models/183816. See README.md for the changes.")
 # Plate title, whether it pauses for magnets, and its STLs with their centres (mm).
 PLATES = [
     ("Base and drive holder, 8 magnets", True, [("t7-base.stl", (50, 90)), ("t7-drive-holder.stl", (128, 90))]),
@@ -96,10 +99,7 @@ def pack(**overrides):
 ''' for n, (_, pause, _) in enumerate(PLATES, 1) if pause)
 
     meta = {"Application": "BambuStudio-02.09.02.65", "CreationDate": date.today().isoformat(),
-            "Title": "Two-part Samsung T7 holder for MacBook lids",
-            "Description": "Remix of RedWizard's Samsung T7 External Drive Case with Cable Holder, "
-                           "https://makerworld.com/en/models/183816. See README.md for the changes.",
-            "License": "BY-NC-SA", "Origin": "remix"}
+            "Title": TITLE, "Description": DESCRIPTION, "License": "BY-NC-SA", "Origin": "remix"}
     files["3D/3dmodel.model"] = (XML + HEAD + "".join(f' <metadata name="{k}">{v}</metadata>\n' for k, v in meta.items())
                                  + f" <resources>\n{resources} </resources>\n"
                                  + f' <build p:UUID="2c7c17d8-22b5-4d84-8835-1976022ea369">\n{items} </build>\n</model>\n')

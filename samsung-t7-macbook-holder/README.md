@@ -2,6 +2,8 @@
 
 A two-part holder for the outside of a MacBook lid. A thin base stays on the lid, held by four Command strips. The drive holder clicks onto it with four pairs of 10 × 1 mm magnets, and four pegs stop it from sliding. Pull the holder off for travel and leave the base on.
 
+There is also a [version for the Lexar E300 enclosure](../lexar-e300-macbook-holder/README.md).
+
 The drive holder **modifies RedWizard's [Samsung T7 External Drive Case with Cable Holder](https://makerworld.com/en/models/183816-samsung-t7-external-drive-case-with-cable-holder)** (MakerWorld 183816), shared under **CC BY-NC-SA 4.0**: credit RedWizard, no commercial use, share alike. See [LICENSE.md](LICENSE.md).
 
 **Status: prototype, printed.** RedWizard's cable cap was too loose, so the cap is now 0.15 mm larger on every side. An earlier design gripped the lid with magnets alone. It does not work and is kept in [`not-working/`](not-working/README.md).
