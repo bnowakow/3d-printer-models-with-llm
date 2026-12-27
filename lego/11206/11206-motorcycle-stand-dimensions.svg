@@ -1,0 +1,41 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1160 1010" font-family="Arial, Helvetica, sans-serif" fill="#18324a">
+<defs><marker id="a" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse"><path d="M0 0 10 5 0 10z" fill="#c4541f"/></marker></defs>
+<rect width="1160" height="1010" fill="#f5f7fa"/>
+<text x="40" y="42" text-anchor="start" font-size="26" font-weight="700">LEGO 11206 motorcycle stand</text>
+<text x="40" y="70" text-anchor="start" font-size="16">Top view and lengthwise section through the pockets. Dimensions in millimeters. Corner rounding and small edge bevels omitted.</text>
+<polygon points="560,450 672.64,450 780.16,490 928,490 992,426 992,154 928,90 780.16,90 672.64,130 560,130 447.36,130 339.84,90 192,90 128,154 128,426 192,490 339.84,490 447.36,450" fill="#7db4dc" stroke="#285f86" stroke-width="1.5"/>
+<rect x="171.81" y="185.2" width="264.381" height="209.6" fill="#4f91c2" stroke="#285f86" stroke-width="1.5" rx="22"/>
+<rect x="197.41" y="219.6" width="213.181" height="140.8" fill="#3b7fb0" stroke="#285f86" stroke-width="1.5" />
+<rect x="197.41" y="229.2" width="213.181" height="121.6" fill="#2f6f9f" stroke="#285f86" stroke-width="1.5" />
+<rect x="182.4" y="234" width="243.2" height="112" fill="none" stroke="#fff" stroke-width="1.5" stroke-dasharray="8 6"/>
+<rect x="683.81" y="185.2" width="264.381" height="209.6" fill="#4f91c2" stroke="#285f86" stroke-width="1.5" rx="22"/>
+<rect x="709.41" y="219.6" width="213.181" height="140.8" fill="#3b7fb0" stroke="#285f86" stroke-width="1.5" />
+<rect x="709.41" y="229.2" width="213.181" height="121.6" fill="#2f6f9f" stroke="#285f86" stroke-width="1.5" />
+<rect x="694.4" y="234" width="243.2" height="112" fill="none" stroke="#fff" stroke-width="1.5" stroke-dasharray="8 6"/>
+<path d="M304 290L304 528" stroke="#c4541f" stroke-width="1.3" stroke-dasharray="5 4"/>
+<path d="M816 290L816 528" stroke="#c4541f" stroke-width="1.3" stroke-dasharray="5 4"/>
+<path d="M304 524L816 524" stroke="#c4541f" stroke-width="2" marker-start="url(#a)" marker-end="url(#a)"/>
+<text x="560" y="516" text-anchor="middle" font-size="18" font-weight="700" fill="#a8430f">64 between axles</text>
+<path d="M128 558L992 558" stroke="#c4541f" stroke-width="2" marker-start="url(#a)" marker-end="url(#a)"/>
+<text x="560" y="582" text-anchor="middle" font-size="18" font-weight="700" fill="#a8430f">108</text>
+<path d="M102 90L102 490" stroke="#c4541f" stroke-width="2" marker-start="url(#a)" marker-end="url(#a)"/>
+<text x="92" y="290" text-anchor="middle" font-size="18" font-weight="700" fill="#a8430f" transform="rotate(-90 92 290)">50</text>
+<path d="M922.59 229.2L1014 229.2" stroke="#c4541f" stroke-width="1.3" stroke-dasharray="5 4"/>
+<path d="M922.59 350.8L1014 350.8" stroke="#c4541f" stroke-width="1.3" stroke-dasharray="5 4"/>
+<path d="M1010 229.2L1010 350.8" stroke="#c4541f" stroke-width="2" marker-start="url(#a)" marker-end="url(#a)"/>
+<text x="1020" y="286" text-anchor="start" font-size="18" font-weight="700" fill="#a8430f">15.2</text>
+<text x="1020" y="308" text-anchor="start" font-size="14">at narrowest</text>
+<text x="1020" y="326" text-anchor="start" font-size="14">17.6 at entry</text>
+<text x="560" y="296" text-anchor="middle" font-size="16" font-weight="700">Waist for claws</text>
+<circle cx="304" cy="779.6" r="121.6" fill="#e3e8ec" stroke="#5a6b78" stroke-width="1.5" stroke-dasharray="8 6"/><text x="304" y="778" text-anchor="middle" font-size="18" font-weight="700">Tire</text><text x="304" y="800" text-anchor="middle" font-size="15">Ø30.4 × 14 wide</text>
+<circle cx="816" cy="779.6" r="121.6" fill="#e3e8ec" stroke="#5a6b78" stroke-width="1.5" stroke-dasharray="8 6"/><text x="816" y="778" text-anchor="middle" font-size="18" font-weight="700">Tire</text><text x="816" y="800" text-anchor="middle" font-size="15">Ø30.4 × 14 wide</text>
+<polygon points="128.0,930.0 128.0,899.6 171.8,899.6 171.8,850.0 197.4,850.0 199.8,853.1 202.2,856.2 204.8,859.1 207.4,862.0 210.2,864.8 213.0,867.5 215.9,870.2 218.9,872.7 221.9,875.1 225.1,877.5 228.3,879.7 231.6,881.9 234.9,883.9 238.3,885.8 241.8,887.7 245.3,889.4 248.9,891.0 252.5,892.5 256.2,893.9 259.9,895.1 263.6,896.3 267.4,897.3 271.2,898.2 275.0,899.0 278.9,899.7 282.8,900.2 286.7,900.6 290.6,901.0 294.5,901.1 298.4,901.2 309.6,901.2 313.5,901.1 317.4,901.0 321.3,900.6 325.2,900.2 329.1,899.7 333.0,899.0 336.8,898.2 340.6,897.3 344.4,896.3 348.1,895.1 351.8,893.9 355.5,892.5 359.1,891.0 362.7,889.4 366.2,887.7 369.7,885.8 373.1,883.9 376.4,881.9 379.7,879.7 382.9,877.5 386.1,875.1 389.1,872.7 392.1,870.2 395.0,867.5 397.8,864.8 400.6,862.0 403.2,859.1 405.8,856.2 408.2,853.1 410.6,850.0 436.2,850.0 436.2,899.6 683.8,899.6 683.8,850.0 709.4,850.0 711.8,853.1 714.2,856.2 716.8,859.1 719.4,862.0 722.2,864.8 725.0,867.5 727.9,870.2 730.9,872.7 733.9,875.1 737.1,877.5 740.3,879.7 743.6,881.9 746.9,883.9 750.3,885.8 753.8,887.7 757.3,889.4 760.9,891.0 764.5,892.5 768.2,893.9 771.9,895.1 775.6,896.3 779.4,897.3 783.2,898.2 787.0,899.0 790.9,899.7 794.8,900.2 798.7,900.6 802.6,901.0 806.5,901.1 810.4,901.2 821.6,901.2 825.5,901.1 829.4,901.0 833.3,900.6 837.2,900.2 841.1,899.7 845.0,899.0 848.8,898.2 852.6,897.3 856.4,896.3 860.1,895.1 863.8,893.9 867.5,892.5 871.1,891.0 874.7,889.4 878.2,887.7 881.7,885.8 885.1,883.9 888.4,881.9 891.7,879.7 894.9,877.5 898.1,875.1 901.1,872.7 904.1,870.2 907.0,867.5 909.8,864.8 912.6,862.0 915.2,859.1 917.8,856.2 920.2,853.1 922.6,850.0 948.2,850.0 948.2,899.6 992.0,899.6 992.0,930.0" fill="#4f91c2" stroke="#285f86" stroke-width="1.5"/>
+<path d="M948.19 850L1022 850" stroke="#c4541f" stroke-width="1.3" stroke-dasharray="5 4"/>
+<path d="M1016 930L1016 850" stroke="#c4541f" stroke-width="2" marker-start="url(#a)" marker-end="url(#a)"/>
+<text x="1026" y="896" text-anchor="start" font-size="18" font-weight="700" fill="#a8430f">10</text>
+<path d="M304 901.2L576 901.2" stroke="#c4541f" stroke-width="1.3" stroke-dasharray="5 4"/>
+<path d="M436.19 850L576 850" stroke="#c4541f" stroke-width="1.3" stroke-dasharray="5 4"/>
+<path d="M560 901.2L560 850" stroke="#c4541f" stroke-width="2" marker-start="url(#a)" marker-end="url(#a)"/>
+<text x="570" y="881.6" text-anchor="start" font-size="18" font-weight="700" fill="#a8430f">6.4 deep</text>
+<text x="560" y="964" text-anchor="middle" font-size="16">Seat floor 3.6 above the bed</text>
+</svg>

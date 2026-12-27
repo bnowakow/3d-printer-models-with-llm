@@ -1,5 +1,9 @@
 # Open book ledges
 
+![The 210 mm wide, 35 mm deep ledge in blue and the wider, deeper ledge in orange](open-book-ledges-preview.png)
+
+![Front and side views of both ledges with overall sizes, hole spacing, clear depth and lip height](open-book-ledge-dimensions.svg)
+
 ## A1 mini: 210 mm wide, 35 mm deep
 
 Open [the A1 mini project](open-book-ledge-210w-35d-A1-mini.3mf). Plate 1 contains the left half and three connector pins; plate 2 contains the right half. The halves lie on their wall-facing backs while printing. Use the matching [OpenSCAD source](open-book-ledge-210w-35d-A1-mini.scad) if you need to change dimensions.

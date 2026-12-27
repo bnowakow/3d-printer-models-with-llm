@@ -1,0 +1,39 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1100 880" font-family="Arial, Helvetica, sans-serif" fill="#18324a">
+<defs><marker id="a" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse"><path d="M0 0 10 5 0 10z" fill="#c4541f"/></marker></defs>
+<rect width="1100" height="880" fill="#f5f7fa"/>
+<text x="40" y="46" text-anchor="start" font-size="26" font-weight="700">Open-book ledges</text>
+<text x="40" y="74" text-anchor="start" font-size="17">Front and side views to one scale. Dimensions in millimeters.</text>
+<text x="110" y="108" text-anchor="start" font-size="20" font-weight="700">35 mm version</text>
+<rect x="110" y="160" width="420" height="240" fill="#7db4dc" stroke="#285f86" stroke-width="1.5" />
+<rect x="110" y="388" width="420" height="12" fill="#4f91c2" stroke="#285f86" stroke-width="1.5" />
+<rect x="118.667" y="328" width="43.3334" height="72" fill="#4f91c2" stroke="#285f86" stroke-width="1.5" />
+<rect x="478" y="328" width="43.3334" height="72" fill="#4f91c2" stroke="#285f86" stroke-width="1.5" />
+<circle cx="181" cy="200" r="6.6" fill="#f5f7fa" stroke="#285f86" stroke-width="1.5"/>
+<circle cx="459" cy="200" r="6.6" fill="#f5f7fa" stroke="#285f86" stroke-width="1.5"/>
+<path d="M181 200L181 255" stroke="#c4541f" stroke-width="1.3" stroke-dasharray="5 4"/><path d="M459 200L459 255" stroke="#c4541f" stroke-width="1.3" stroke-dasharray="5 4"/><path d="M181 250L459 250" stroke="#c4541f" stroke-width="2" marker-start="url(#a)" marker-end="url(#a)"/><text x="320.0" y="242" text-anchor="middle" font-size="17" font-weight="700" fill="#a8430f">139 between holes</text>
+<path d="M110 422L530 422" stroke="#c4541f" stroke-width="2" marker-start="url(#a)" marker-end="url(#a)"/><text x="320.0" y="444" text-anchor="middle" font-size="18" font-weight="700" fill="#a8430f">210</text>
+<path d="M88 160L88 400" stroke="#c4541f" stroke-width="2" marker-start="url(#a)" marker-end="url(#a)"/><text x="78" y="280" text-anchor="middle" font-size="18" font-weight="700" fill="#a8430f" transform="rotate(-90 78 280)">120</text>
+<path d="M459 200L558 200" stroke="#c4541f" stroke-width="1.3" stroke-dasharray="5 4"/><path d="M548 160L548 200" stroke="#c4541f" stroke-width="2" marker-start="url(#a)" marker-end="url(#a)"/><text x="557" y="186" text-anchor="start" font-size="17" font-weight="700" fill="#a8430f">20</text>
+<rect x="786" y="146" width="14" height="268" fill="#c9d1d8" stroke="none" stroke-width="1.5" /><text x="780" y="280" text-anchor="middle" font-size="16" transform="rotate(-90 780 280)">Wall</text>
+<path d="M800 160h12v228h50v-60h8v72h-70z" fill="#7db4dc" stroke="#285f86" stroke-width="1.5"/>
+<path d="M800 422L870 422" stroke="#c4541f" stroke-width="2" marker-start="url(#a)" marker-end="url(#a)"/><text x="835.0" y="444" text-anchor="middle" font-size="18" font-weight="700" fill="#a8430f">35 deep</text>
+<path d="M812 314L862 314" stroke="#c4541f" stroke-width="2" marker-start="url(#a)" marker-end="url(#a)"/><text x="848" y="304" text-anchor="middle" font-size="17" font-weight="700" fill="#a8430f">25 clear</text>
+<path d="M886 328L886 388" stroke="#c4541f" stroke-width="2" marker-start="url(#a)" marker-end="url(#a)"/><text x="896" y="364" text-anchor="start" font-size="17" font-weight="700" fill="#a8430f">30 lip</text>
+<text x="110" y="503" text-anchor="start" font-size="20" font-weight="700">Deep version</text>
+<rect x="110" y="555" width="556" height="240" fill="#7db4dc" stroke="#285f86" stroke-width="1.5" />
+<rect x="110" y="783" width="556" height="12" fill="#4f91c2" stroke="#285f86" stroke-width="1.5" />
+<rect x="130" y="723" width="100" height="72" fill="#4f91c2" stroke="#285f86" stroke-width="1.5" />
+<rect x="546" y="723" width="100" height="72" fill="#4f91c2" stroke="#285f86" stroke-width="1.5" />
+<circle cx="249" cy="595" r="6.6" fill="#f5f7fa" stroke="#285f86" stroke-width="1.5"/>
+<circle cx="527" cy="595" r="6.6" fill="#f5f7fa" stroke="#285f86" stroke-width="1.5"/>
+<path d="M249 595L249 650" stroke="#c4541f" stroke-width="1.3" stroke-dasharray="5 4"/><path d="M527 595L527 650" stroke="#c4541f" stroke-width="1.3" stroke-dasharray="5 4"/><path d="M249 645L527 645" stroke="#c4541f" stroke-width="2" marker-start="url(#a)" marker-end="url(#a)"/><text x="388.0" y="637" text-anchor="middle" font-size="17" font-weight="700" fill="#a8430f">139 between holes</text>
+<path d="M110 817L666 817" stroke="#c4541f" stroke-width="2" marker-start="url(#a)" marker-end="url(#a)"/><text x="388.0" y="839" text-anchor="middle" font-size="18" font-weight="700" fill="#a8430f">278</text>
+<path d="M88 555L88 795" stroke="#c4541f" stroke-width="2" marker-start="url(#a)" marker-end="url(#a)"/><text x="78" y="675" text-anchor="middle" font-size="18" font-weight="700" fill="#a8430f" transform="rotate(-90 78 675)">120</text>
+<path d="M527 595L694 595" stroke="#c4541f" stroke-width="1.3" stroke-dasharray="5 4"/><path d="M684 555L684 595" stroke="#c4541f" stroke-width="2" marker-start="url(#a)" marker-end="url(#a)"/><text x="693" y="581" text-anchor="start" font-size="17" font-weight="700" fill="#a8430f">20</text>
+<rect x="786" y="541" width="14" height="268" fill="#c9d1d8" stroke="none" stroke-width="1.5" /><text x="780" y="675" text-anchor="middle" font-size="16" transform="rotate(-90 780 675)">Wall</text>
+<path d="M800 555h12v228h125v-60h8v72h-145z" fill="#7db4dc" stroke="#285f86" stroke-width="1.5"/>
+<path d="M800 817L945 817" stroke="#c4541f" stroke-width="2" marker-start="url(#a)" marker-end="url(#a)"/><text x="872.5" y="839" text-anchor="middle" font-size="18" font-weight="700" fill="#a8430f">72.5 deep</text>
+<path d="M812 709L937 709" stroke="#c4541f" stroke-width="2" marker-start="url(#a)" marker-end="url(#a)"/><text x="874.5" y="699" text-anchor="middle" font-size="17" font-weight="700" fill="#a8430f">62.5 clear</text>
+<path d="M961 723L961 783" stroke="#c4541f" stroke-width="2" marker-start="url(#a)" marker-end="url(#a)"/><text x="971.0" y="759" text-anchor="start" font-size="17" font-weight="700" fill="#a8430f">30 lip</text>
+<text x="800" y="122" text-anchor="start" font-size="15">Hole diameter 6.6. Back and shelf 6 thick.</text>
+</svg>
