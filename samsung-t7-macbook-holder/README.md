@@ -36,7 +36,7 @@ The strip insets are 0.6 mm deep, so any thicker strip touches the lid. They ass
 
 ## Print
 
-Open [t7-two-part-holder-A1-mini.3mf](t7-two-part-holder-A1-mini.3mf). It is set up for the Bambu Lab A1 mini with a 0.4 mm nozzle, 0.28 mm layers, 3 walls, 25% infill, PLA and automatic supports. Print the parts as placed.
+Open [t7-two-part-holder-A1-mini.3mf](t7-two-part-holder-A1-mini.3mf). It is set up for the Bambu Lab A1 mini with a 0.4 mm nozzle, 0.28 mm layers, 3 walls, 25% infill, PLA and no supports. Print the parts as placed.
 
 - **Plate 1** has the base and the drive holder. One pause serves all eight magnets.
 - **Plate 2** has a small test pair: one magnet and one peg of each part. Print this first.

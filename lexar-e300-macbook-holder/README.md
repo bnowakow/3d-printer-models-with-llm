@@ -50,7 +50,7 @@ Magnets, pegs, strip insets, wall thickness and the cap's 0.15 mm press fit are 
 
 ## Print
 
-Open [e300-two-part-holder-A1-mini.3mf](e300-two-part-holder-A1-mini.3mf). It is set up for the Bambu Lab A1 mini with a 0.4 mm nozzle, 0.28 mm layers, 3 walls, 25% infill, Bambu PETG Translucent and automatic supports. Print the parts as placed, on the textured PEI plate.
+Open [e300-two-part-holder-A1-mini.3mf](e300-two-part-holder-A1-mini.3mf). It is set up for the Bambu Lab A1 mini with a 0.4 mm nozzle, 0.28 mm layers, 3 walls, 25% infill, Bambu PETG Translucent and no supports. Print the parts as placed, on the textured PEI plate.
 
 Keep PETG dry, or it strings and turns cloudy. It prints more slowly than the PLA of the T7 holder. Bambu's preset does not support the Cool Plate.
 
@@ -69,8 +69,6 @@ The magnets and pegs are those of the T7 holder. To check them first, print plat
 2. Put a tiny drop of super glue in each pocket.
 3. Press in one magnet at a time, marked face up, with a wooden or plastic tool. Each must sit below the surface.
 4. Let the glue set, then resume.
-
-Remove any support from the strip insets and peg holes.
 
 ## Mount
 
