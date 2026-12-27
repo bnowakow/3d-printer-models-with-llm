@@ -131,7 +131,7 @@
   "50"
  ],
  "different_settings_to_system": [
-  "enable_support;sparse_infill_density;support_type;wall_loops",
+  "sparse_infill_density;support_type;wall_loops",
   "",
   ""
  ],
@@ -167,7 +167,7 @@
   "0"
  ],
  "enable_prime_tower": "1",
- "enable_support": "1",
+ "enable_support": "0",
  "enable_support_ironing": "0",
  "enable_tower_interface_features": "0",
  "enable_wrapping_detection": "0",
