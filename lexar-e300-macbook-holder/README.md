@@ -23,6 +23,7 @@ The drive holder and cap **adapt RedWizard's [Samsung T7 External Drive Case wit
 - **Eight 10 × 1 mm neodymium magnets**, four in each part
 - **Four small Command strips**, 46 × 16 mm including the pull tab
 - Super glue
+- Bambu PETG Translucent filament
 
 ## Dimensions
 
@@ -43,12 +44,15 @@ What changed from the T7 holder:
 - The base is too narrow for strips side by side, so two of the four strips run across the middle.
 - The cable opening is 26 × 8 mm. It leaves room for the plug and should keep the activity light visible.
 - The cooling slots are longer. An NVMe drive usually runs warmer than a T7.
+- It prints in transparent PETG instead of PLA, which stands more heat.
 
 Magnets, pegs, strip insets, wall thickness and the cap's 0.15 mm press fit are the same.
 
 ## Print
 
-Open [e300-two-part-holder-A1-mini.3mf](e300-two-part-holder-A1-mini.3mf). It is set up for the Bambu Lab A1 mini with a 0.4 mm nozzle, 0.28 mm layers, 3 walls, 25% infill, PLA and automatic supports. Print the parts as placed.
+Open [e300-two-part-holder-A1-mini.3mf](e300-two-part-holder-A1-mini.3mf). It is set up for the Bambu Lab A1 mini with a 0.4 mm nozzle, 0.28 mm layers, 3 walls, 25% infill, Bambu PETG Translucent and automatic supports. Print the parts as placed, on the textured PEI plate.
+
+Keep PETG dry, or it strings and turns cloudy. It prints more slowly than the PLA of the T7 holder. Bambu's preset does not support the Cool Plate.
 
 - **Plate 1** has the fit test and the cable cap. Print this first.
 - **Plate 2** has the base and the drive holder. One pause serves all eight magnets.
@@ -79,7 +83,7 @@ Remove any support from the strip insets and peg holes.
 
 **To remove the base,** take the holder off, then stretch each tab slowly along the lid, one strip at a time. Never pull a tab away from the lid or pry the base.
 
-- **Watch the heat.** Command strips can soften above 40 °C and PLA above about 55 °C. Feel the drive and the base after the first long transfer. If the drive gets hot, take the holder off the lid for long transfers and print the holder in PETG.
+- **Watch the heat.** Command strips can soften above 40 °C, well before PETG does. Feel the drive and the base after the first long transfer. If the drive gets hot, take the holder off the lid for long transfers.
 - 3M does not list laptops as a use, so check the strips now and then.
 - Keep the magnets away from implants such as pacemakers, magnetic-stripe cards and children.
 
@@ -93,3 +97,4 @@ Remove any support from the strip insets and peg holes.
 | [test-fit.stl](test-fit.stl) | 15 mm piece of the holder, to try the drive and the cap |
 | [make-holder.py](make-holder.py) | Builds the STLs, with shared shapes from the T7 holder's script |
 | [make-3mf.py](make-3mf.py) | Builds the project and its pause. It replaces changes saved from Bambu Studio |
+| [filament-petg-translucent.json](filament-petg-translucent.json) | Bambu's PETG Translucent settings for the A1 mini, used by make-3mf.py |
