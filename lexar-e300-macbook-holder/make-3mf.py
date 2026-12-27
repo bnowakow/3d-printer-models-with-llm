@@ -2,9 +2,10 @@
 """Pack the STLs into a Bambu Studio project for the A1 mini, with the magnet pause.
 
 Run make-holder.py first. Uses the packer and print settings of
-../samsung-t7-macbook-holder. Needs the same packages as make-holder.py.
+../samsung-t7-macbook-holder, with another filament. Needs the same packages as make-holder.py.
 """
 import importlib.util
+import json
 from pathlib import Path
 
 ROOT = Path(__file__).resolve().parent
@@ -23,5 +24,8 @@ pack.PLATES = [
     ("Base and drive holder, 8 magnets", True, [("e300-base.stl", (60, 90)), ("e300-drive-holder.stl", (120, 90))]),
 ]
 
+# Bambu Studio 02.09.02.65's preset "Bambu PETG Translucent @BBL A1M", in place of the T7's PLA.
+FILAMENT = json.loads((ROOT / "filament-petg-translucent.json").read_text())
+
 if __name__ == "__main__":
-    pack.pack()   # replaces the project, including changes saved from Bambu Studio
+    pack.pack(**FILAMENT)   # replaces the project, including changes saved from Bambu Studio
