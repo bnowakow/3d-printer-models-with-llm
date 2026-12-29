@@ -2,7 +2,7 @@
 
 Catalog checked against [Play Conveyor on Thangs](https://thangs.com/designer/Play%20Conveyor) (both pages) on 2026-12-29. **Downloaded** means a matching extracted folder exists locally; **not downloaded** means it was absent from that folder. This does not verify account purchases, membership rights, or what may be stored elsewhere.
 
-Local extraction: `/Users/sup/Downloads/Play Conveyor`. The model previews below are extracted from local 3MF files and remain ignored by Git; run `make play-conveyor` to regenerate them.
+Local extraction: `/Users/sup/Downloads/Play Conveyor`. The model previews below are extracted from local 3MF files and committed with this catalog so they render on GitHub. Run `make play-conveyor` to regenerate them after changing the local downloads.
 
 ## Downloaded locally
 

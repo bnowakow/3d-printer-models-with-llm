@@ -67,7 +67,7 @@ def main():
     folders = [x for x in args.downloads.iterdir() if x.is_dir()]
     local = {slug(x.name): x for x in folders}
     images = HERE / 'catalog-images'; images.mkdir(exist_ok=True)
-    lines = ['# Play Conveyor', '', 'Catalog checked against [Play Conveyor on Thangs](https://thangs.com/designer/Play%20Conveyor) (both pages) on 2026-12-29. **Downloaded** means a matching extracted folder exists locally; **not downloaded** means it was absent from that folder. This does not verify account purchases, membership rights, or what may be stored elsewhere.', '', f'Local extraction: `{args.downloads}`. The model previews below are extracted from local 3MF files and remain ignored by Git; run `make play-conveyor` to regenerate them.', '', '## Downloaded locally', '', '| Preview | Model and Thangs page | Local files |', '| --- | --- | --- |']
+    lines = ['# Play Conveyor', '', 'Catalog checked against [Play Conveyor on Thangs](https://thangs.com/designer/Play%20Conveyor) (both pages) on 2026-12-29. **Downloaded** means a matching extracted folder exists locally; **not downloaded** means it was absent from that folder. This does not verify account purchases, membership rights, or what may be stored elsewhere.', '', f'Local extraction: `{args.downloads}`. The model previews below are extracted from local 3MF files and committed with this catalog so they render on GitHub. Run `make play-conveyor` to regenerate them after changing the local downloads.', '', '## Downloaded locally', '', '| Preview | Model and Thangs page | Local files |', '| --- | --- | --- |']
     missing = []
     used = set()
     for name, model_id in rows:
