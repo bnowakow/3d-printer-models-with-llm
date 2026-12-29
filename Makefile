@@ -1,4 +1,4 @@
-.PHONY: help codex-commit claude-commit install-skills lego-set check-prints test-check-prints play-conveyor-3mf play-conveyor
+.PHONY: help codex-commit claude-commit install-skills lego-set check-prints test-check-prints play-conveyor-3mf play-conveyor play-conveyor-credits
 
 .DEFAULT_GOAL := help
 
@@ -13,6 +13,7 @@ help:
 	@echo "  install-skills        Link repository skills for Codex and Claude Code"
 	@echo "  lego-set SET_ID=11206 Create or locate a set directory under lego/"
 	@echo "  play-conveyor        Refresh Play Conveyor local download checklist"
+	@echo "  play-conveyor-credits Check remaining monthly Play Conveyor credits on Thangs"
 	@echo "  check-prints          Check STL meshes, and 3MF projects against their guides"
 	@echo "  test-check-prints     Test the print file checker"
 	@echo "  play-conveyor-3mf     Build a private, source-labelled Bambu Studio 3MF"
@@ -43,8 +44,12 @@ test-check-prints:
 	python3 shared/utilities/test_check_print_files.py
 
 play-conveyor-3mf:
-	@command -v codex >/dev/null || { echo "codex CLI is required" >&2; exit 127; }
-	@printf '%s\n' 'Follow shared/skills/create-play-conveyor-3mf/SKILL.md in this repository. Create and verify the private Play Conveyor 3MF from Play Conveyor/models. Perform every Bambu Studio Auto Orient, plate layout, slice, support, and save check required by AGENTS.md. Do not commit or publish copyrighted source files or the resulting project.' | codex exec -
+	@python3 "Play Conveyor/merge-projects.py"
+	@echo "Drafts created. Open every plate in Bambu Studio and complete the Auto Orient, layout, slicing and support checks in AGENTS.md before printing."
 
 play-conveyor:
 	@python3 "Play Conveyor/refresh-catalog.py"
+
+play-conveyor-credits:
+	@command -v codex >/dev/null || { echo "codex CLI is required" >&2; exit 127; }
+	@printf '%s\n' 'Follow shared/skills/check-play-conveyor-credits/SKILL.md in this repository. Use Computer Use to read the current monthly credit balance for my Play Conveyor membership on Thangs. Do not spend credits or download models.' | codex exec -

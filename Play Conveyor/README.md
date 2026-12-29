@@ -2,6 +2,8 @@
 
 The 17 downloaded project folders live in `models/`. They and any generated combined 3MF or model images are ignored by Git because the designs are copyrighted. The original copies remain in Downloads.
 
-Run `make play-conveyor-3mf` from the repository root to create `Play Conveyor.3mf` in this directory. The workflow records a plate-to-project mapping and verifies every plate in Bambu Studio. See [the skill](../shared/skills/create-play-conveyor-3mf/SKILL.md) for the selection and verification rules.
+Run `make play-conveyor-3mf` from the repository root to rebuild the three private draft projects, `Play Conveyor - Part 1.3mf` through `Part 3.3mf`. They contain 65 source-named plates from 21 ready-to-print source files, including fixed and sliding variants. [The plate map](plate-map.md) lists each source. These drafts retain the original source printer presets (mostly P1S, one A1); select your actual printer, Auto Orient, inspect layout, slice every plate and save from Bambu Studio before printing. See [the skill](../shared/skills/create-play-conveyor-3mf/SKILL.md).
+
+Run `make play-conveyor-credits` in a Computer Use capable Codex environment to check the current monthly Play Conveyor credit balance in your signed-in Thangs account. See [the credit-check skill](../shared/skills/check-play-conveyor-credits/SKILL.md).
 
 See the [illustrated model inventory](CATALOG.md) for downloaded and missing files. Run `make play-conveyor` to refresh it from the Downloads extraction.

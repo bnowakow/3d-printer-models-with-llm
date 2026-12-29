@@ -3,6 +3,7 @@
 from __future__ import annotations
 
 import copy
+import math
 import json
 import re
 import uuid
@@ -48,6 +49,10 @@ def build_group(sources, output):
     plate_rows = []
     next_id = 2
     next_plate = 1
+    next_identify = 1
+    target_columns = math.ceil(math.sqrt(sum(
+        len(ET.fromstring(zipfile.ZipFile(p).read('Metadata/model_settings.config')).findall('plate'))
+        for p in sources)))
     with zipfile.ZipFile(output, 'w', compression=zipfile.ZIP_DEFLATED) as result:
         for project_index, source in enumerate(sources, 1):
             with zipfile.ZipFile(source) as archive:
@@ -73,10 +78,6 @@ def build_group(sources, output):
                             component.set(f'{{{PROD}}}path', new_path)
                             copied[new_path.lstrip('/')] = archive.read(old_path.lstrip('/'))
                     resources.append(node)
-                for item in original.find(f'{{{CORE}}}build'):
-                    node = copy.deepcopy(item)
-                    node.set('objectid', str(id_map[item.get('objectid')]))
-                    build.append(node)
                 for obj in config.findall('object'):
                     node = copy.deepcopy(obj)
                     node.set('id', str(id_map[obj.get('id')]))
@@ -84,13 +85,16 @@ def build_group(sources, output):
                              (metadata(node, 'name') or 'model'))
                     settings.append(node)
                 plates = config.findall('plate')
+                source_columns = math.ceil(math.sqrt(len(plates)))
+                source_start_plate = next_plate
+                instance_plates = {}
                 for local_number, plate in enumerate(plates, 1):
                     node = copy.deepcopy(plate)
                     name = source.parent.name.replace('_', ' ')
                     if len(list(source.parent.glob('*Ready to Print*.3mf'))) > 1:
                         name += ' — ' + ('Sliding' if 'sliding' in source.name.lower() else 'Fixed')
                     if len(plates) > 1:
-                        name += f' {local_number}/{len(plates)}'
+                        name += f' {local_number} of {len(plates)}'
                     metadata(node, 'plater_id', next_plate)
                     metadata(node, 'plater_name', name)
                     for entry in node.findall('metadata'):
@@ -101,12 +105,35 @@ def build_group(sources, output):
                                 copied[new_path] = archive.read(old_path)
                                 entry.set('value', new_path)
                     for instance in node.findall('model_instance'):
+                        old_object = next(v.get('value') for v in instance.findall('metadata')
+                                          if v.get('key') == 'object_id')
+                        instance_id = next(v.get('value') for v in instance.findall('metadata')
+                                           if v.get('key') == 'instance_id')
+                        instance_plates[(old_object, int(instance_id))] = (local_number - 1, next_plate - 1)
                         for item in instance.findall('metadata'):
                             if item.get('key') == 'object_id':
                                 item.set('value', str(id_map[item.get('value')]))
+                            elif item.get('key') == 'identify_id':
+                                item.set('value', str(next_identify))
+                                next_identify += 1
                     settings.append(node)
                     plate_rows.append((next_plate, name, source.relative_to(HERE)))
                     next_plate += 1
+                occurrences = {}
+                for item in original.find(f'{{{CORE}}}build'):
+                    old_object = item.get('objectid')
+                    instance_id = occurrences.get(old_object, 0)
+                    occurrences[old_object] = instance_id + 1
+                    source_plate, target_plate = instance_plates[(old_object, instance_id)]
+                    source_col, source_row = source_plate % source_columns, source_plate // source_columns
+                    target_col, target_row = target_plate % target_columns, target_plate // target_columns
+                    node = copy.deepcopy(item)
+                    node.set('objectid', str(id_map[old_object]))
+                    transform = [float(v) for v in node.get('transform').split()]
+                    transform[9] += (target_col - source_col) * 307.2
+                    transform[10] += (source_row - target_row) * 307.2
+                    node.set('transform', ' '.join(f'{v:.9g}' for v in transform))
+                    build.append(node)
                 for assembly in config.findall('assemble'):
                     node = copy.deepcopy(assembly)
                     for item in node.findall('assemble_item'):
