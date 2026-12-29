@@ -1,2 +1,7 @@
 .DS_Store
 __pycache__/
+/Play Conveyor/models/
+/Play Conveyor/*.3mf
+/Play Conveyor/images/
+/Play Conveyor/catalog-images/previews/
+/Play Conveyor/extracted/

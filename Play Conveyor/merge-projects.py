@@ -1,0 +1,164 @@
+#!/usr/bin/env python3
+"""Combine the owned Bambu 3MF source projects, preserving their plates."""
+from __future__ import annotations
+
+import copy
+import json
+import re
+import uuid
+import zipfile
+from pathlib import Path
+from xml.etree import ElementTree as ET
+
+HERE = Path(__file__).resolve().parent
+CORE = 'http://schemas.microsoft.com/3dmanufacturing/core/2015/02'
+PROD = 'http://schemas.microsoft.com/3dmanufacturing/production/2015/06'
+REL = 'http://schemas.openxmlformats.org/package/2006/relationships'
+ET.register_namespace('', CORE)
+ET.register_namespace('p', PROD)
+
+
+def metadata(node, key, value=None):
+    for entry in node.findall('metadata'):
+        if entry.get('key') == key:
+            if value is not None:
+                entry.set('value', str(value))
+            return entry.get('value')
+    if value is not None:
+        ET.SubElement(node, 'metadata', key=key, value=str(value))
+    return None
+
+
+def xml(node):
+    return ET.tostring(node, encoding='utf-8', xml_declaration=True)
+
+
+def build_group(sources, output):
+    first = zipfile.ZipFile(sources[0])
+    model = ET.fromstring(first.read('3D/3dmodel.model'))
+    settings = ET.fromstring(first.read('Metadata/model_settings.config'))
+    resources = model.find(f'{{{CORE}}}resources')
+    build = model.find(f'{{{CORE}}}build')
+    resources.clear()
+    build.clear()
+    settings.clear()
+    relationships = ET.Element(f'{{{REL}}}Relationships')
+    copied = {}
+    next_mesh = 1
+    plate_rows = []
+    next_id = 2
+    next_plate = 1
+    with zipfile.ZipFile(output, 'w', compression=zipfile.ZIP_DEFLATED) as result:
+        for project_index, source in enumerate(sources, 1):
+            with zipfile.ZipFile(source) as archive:
+                original = ET.fromstring(archive.read('3D/3dmodel.model'))
+                config = ET.fromstring(archive.read('Metadata/model_settings.config'))
+                id_map = {}
+                prefix = f's{project_index}_'
+                path_map = {}
+                for obj in original.find(f'{{{CORE}}}resources'):
+                    old_id = obj.get('id')
+                    new_id = next_id
+                    next_id += 1
+                    id_map[old_id] = new_id
+                    node = copy.deepcopy(obj)
+                    node.set('id', str(new_id))
+                    for component in node.findall(f'.//{{{CORE}}}component'):
+                        old_path = component.get(f'{{{PROD}}}path')
+                        if old_path:
+                            if old_path not in path_map:
+                                path_map[old_path] = f'/3D/Objects/object_{next_mesh}.model'
+                                next_mesh += 1
+                            new_path = path_map[old_path]
+                            component.set(f'{{{PROD}}}path', new_path)
+                            copied[new_path.lstrip('/')] = archive.read(old_path.lstrip('/'))
+                    resources.append(node)
+                for item in original.find(f'{{{CORE}}}build'):
+                    node = copy.deepcopy(item)
+                    node.set('objectid', str(id_map[item.get('objectid')]))
+                    build.append(node)
+                for obj in config.findall('object'):
+                    node = copy.deepcopy(obj)
+                    node.set('id', str(id_map[obj.get('id')]))
+                    metadata(node, 'name', source.parent.name.replace('_', ' ') + ' — ' +
+                             (metadata(node, 'name') or 'model'))
+                    settings.append(node)
+                plates = config.findall('plate')
+                for local_number, plate in enumerate(plates, 1):
+                    node = copy.deepcopy(plate)
+                    name = source.parent.name.replace('_', ' ')
+                    if len(list(source.parent.glob('*Ready to Print*.3mf'))) > 1:
+                        name += ' — ' + ('Sliding' if 'sliding' in source.name.lower() else 'Fixed')
+                    if len(plates) > 1:
+                        name += f' {local_number}/{len(plates)}'
+                    metadata(node, 'plater_id', next_plate)
+                    metadata(node, 'plater_name', name)
+                    for entry in node.findall('metadata'):
+                        if entry.get('key') in ('thumbnail_file', 'thumbnail_no_light_file', 'top_file', 'pick_file'):
+                            old_path = entry.get('value')
+                            if old_path in archive.namelist():
+                                new_path = f'Metadata/{prefix}{Path(old_path).name}'
+                                copied[new_path] = archive.read(old_path)
+                                entry.set('value', new_path)
+                    for instance in node.findall('model_instance'):
+                        for item in instance.findall('metadata'):
+                            if item.get('key') == 'object_id':
+                                item.set('value', str(id_map[item.get('value')]))
+                    settings.append(node)
+                    plate_rows.append((next_plate, name, source.relative_to(HERE)))
+                    next_plate += 1
+                for assembly in config.findall('assemble'):
+                    node = copy.deepcopy(assembly)
+                    for item in node.findall('assemble_item'):
+                        item.set('object_id', str(id_map[item.get('object_id')]))
+                    settings.append(node)
+        for index, (path, data) in enumerate(sorted(copied.items()), 1):
+            result.writestr(path, data)
+            if path.endswith('.model'):
+                ET.SubElement(relationships, f'{{{REL}}}Relationship',
+                              Target='/' + path, Id=f'rel-{index}',
+                              Type='http://schemas.microsoft.com/3dmanufacturing/2013/01/3dmodel')
+        for path in ('[Content_Types].xml', '_rels/.rels',
+                     'Metadata/project_settings.config', 'Metadata/slice_info.config'):
+            result.writestr(path, first.read(path))
+        ET.register_namespace('', REL)
+        result.writestr('3D/_rels/3dmodel.model.rels', xml(relationships))
+        ET.register_namespace('', CORE)
+        result.writestr('3D/3dmodel.model', xml(model))
+        result.writestr('Metadata/model_settings.config', xml(settings))
+    first.close()
+    print(f'Created {output}: {len(sources)} source projects, '
+          f'{len(plate_rows)} named plates, {next_id - 2} objects')
+    return plate_rows
+
+
+def main():
+    sources = []
+    for folder in sorted((HERE / 'models').iterdir()):
+        if folder.is_dir():
+            sources += [p for p in sorted(folder.glob('*.3mf'))
+                        if 'ready to print' in p.name.lower()]
+    if len(sources) < 17:
+        raise SystemExit(f'Expected at least 17 source projects, found {len(sources)}')
+    groups = [[]]
+    plate_count = 0
+    for source in sources:
+        with zipfile.ZipFile(source) as archive:
+            count = len(ET.fromstring(archive.read('Metadata/model_settings.config')).findall('plate'))
+        if groups[-1] and plate_count + count > 30:
+            groups.append([])
+            plate_count = 0
+        groups[-1].append(source)
+        plate_count += count
+    rows = []
+    for number, group in enumerate(groups, 1):
+        output = HERE / f'Play Conveyor - Part {number}.3mf'
+        rows += [(output.name, *row) for row in build_group(group, output)]
+    (HERE / 'plate-map.md').write_text('# Play Conveyor plate map\n\n'
+        '| Project | Plate | Name | Source 3MF |\n| --- | ---: | --- | --- |\n' +
+        ''.join(f'| `{project}` | {i} | {name} | `{source}` |\n'
+                for project, i, name, source in rows))
+
+
+if __name__ == '__main__':
+    main()
