@@ -34,6 +34,12 @@ def xml(node):
     return ET.tostring(node, encoding='utf-8', xml_declaration=True)
 
 
+def variant_name(source):
+    """Name one of several ready-to-print projects in the same model folder."""
+    variant = source.stem.split('Ready to Print - ')[-1]
+    return next((word for word in ('Sliding', 'Fixed') if word in variant), variant)
+
+
 def build_group(sources, output):
     first = zipfile.ZipFile(sources[0])
     model = ET.fromstring(first.read('3D/3dmodel.model'))
@@ -92,7 +98,7 @@ def build_group(sources, output):
                     node = copy.deepcopy(plate)
                     name = source.parent.name.replace('_', ' ')
                     if len(list(source.parent.glob('*Ready to Print*.3mf'))) > 1:
-                        name += ' — ' + ('Sliding' if 'sliding' in source.name.lower() else 'Fixed')
+                        name += ' — ' + variant_name(source)
                     if len(plates) > 1:
                         name += f' {local_number} of {len(plates)}'
                     metadata(node, 'plater_id', next_plate)
