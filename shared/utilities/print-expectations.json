@@ -556,5 +556,221 @@
         }
       }
     ]
+  },
+  "lego/76460/stud-fit-test/76460-stud-fit-test-A1-mini.3mf": {
+    "guide": "lego/76460/stud-fit-test/README.md",
+    "statements": [
+      {
+        "quote": "It is set up for the Bambu Lab A1 mini with a 0.4 mm nozzle, 0.2 mm layers, 3 walls, 15% infill, PLA and no supports.",
+        "expect": {
+          "printer": "Bambu Lab A1 mini",
+          "nozzle_mm": 0.4,
+          "layer_height_mm": 0.2,
+          "walls": 3,
+          "infill": "15%",
+          "filament": "PLA",
+          "supports": false,
+          "plates": [
+            {
+              "76460-stud-fit-test.stl": 1
+            }
+          ]
+        }
+      }
+    ]
+  },
+  "lego/76460/stud-fit-test/76460-stud-fit-test-A1.3mf": {
+    "guide": "lego/76460/stud-fit-test/README.md",
+    "statements": [
+      {
+        "quote": "It is set up for the Bambu Lab A1 with a 0.4 mm nozzle, 0.2 mm layers, 3 walls, 15% infill, PLA and no supports.",
+        "expect": {
+          "printer": "Bambu Lab A1",
+          "nozzle_mm": 0.4,
+          "layer_height_mm": 0.2,
+          "walls": 3,
+          "infill": "15%",
+          "filament": "PLA",
+          "supports": false,
+          "plates": [
+            {
+              "76460-stud-fit-test.stl": 1
+            }
+          ]
+        }
+      }
+    ]
+  },
+  "lego/76460/great-hall-stage/76460-great-hall-stage-A1-mini.3mf": {
+    "guide": "lego/76460/great-hall-stage/README.md",
+    "statements": [
+      {
+        "quote": "It is set up for the Bambu Lab A1 mini with a 0.4 mm nozzle, 0.2 mm layers, 3 walls, 15% infill, PLA and no supports.",
+        "expect": {
+          "printer": "Bambu Lab A1 mini",
+          "nozzle_mm": 0.4,
+          "layer_height_mm": 0.2,
+          "walls": 3,
+          "infill": "15%",
+          "filament": "PLA",
+          "supports": false,
+          "plates": [
+            {
+              "76460-great-hall-stage.stl": 1
+            }
+          ]
+        }
+      }
+    ]
+  },
+  "lego/76460/great-hall-stage/76460-great-hall-stage-A1.3mf": {
+    "guide": "lego/76460/great-hall-stage/README.md",
+    "statements": [
+      {
+        "quote": "It is set up for the Bambu Lab A1 with a 0.4 mm nozzle, 0.2 mm layers, 3 walls, 15% infill, PLA and no supports.",
+        "expect": {
+          "printer": "Bambu Lab A1",
+          "nozzle_mm": 0.4,
+          "layer_height_mm": 0.2,
+          "walls": 3,
+          "infill": "15%",
+          "filament": "PLA",
+          "supports": false,
+          "plates": [
+            {
+              "76460-great-hall-stage.stl": 1
+            }
+          ]
+        }
+      }
+    ]
+  },
+  "lego/76460/gothic-wall-shelf/76460-wall-shelf-A1-mini.3mf": {
+    "guide": "lego/76460/gothic-wall-shelf/README.md",
+    "statements": [
+      {
+        "quote": "It is set up for the Bambu Lab A1 mini with a 0.4 mm nozzle, 0.2 mm layers, 4 walls, 20% infill, PLA and no supports.",
+        "expect": {
+          "printer": "Bambu Lab A1 mini",
+          "nozzle_mm": 0.4,
+          "layer_height_mm": 0.2,
+          "walls": 4,
+          "infill": "20%",
+          "filament": "PLA",
+          "supports": false
+        }
+      },
+      {
+        "quote": "- **Plate 1** has the panel: about 3 h 06 min and 140 g. - **Plate 2** has the six stud plates: about 1 h and 32 g.",
+        "expect": {
+          "plates": [
+            {
+              "76460-wall-shelf-panel.stl": 1
+            },
+            {
+              "76460-wall-shelf-plate-table.stl": 1,
+              "76460-wall-shelf-plate-tower.stl": 1,
+              "76460-wall-shelf-plate-hourglass.stl": 1,
+              "76460-wall-shelf-plate-cat-draco.stl": 1,
+              "76460-wall-shelf-plate-stool-hermione.stl": 1,
+              "76460-wall-shelf-plate-mcgonagall.stl": 1
+            }
+          ]
+        }
+      }
+    ]
+  },
+  "lego/76460/gothic-wall-shelf/76460-wall-shelf-A1.3mf": {
+    "guide": "lego/76460/gothic-wall-shelf/README.md",
+    "statements": [
+      {
+        "quote": "It is set up for the Bambu Lab A1 with a 0.4 mm nozzle, 0.2 mm layers, 4 walls, 20% infill, PLA and no supports.",
+        "expect": {
+          "printer": "Bambu Lab A1",
+          "nozzle_mm": 0.4,
+          "layer_height_mm": 0.2,
+          "walls": 4,
+          "infill": "20%",
+          "filament": "PLA",
+          "supports": false
+        }
+      },
+      {
+        "quote": "The panel and all six stud plates share one plate",
+        "expect": {
+          "plates": [
+            {
+              "76460-wall-shelf-panel.stl": 1,
+              "76460-wall-shelf-plate-table.stl": 1,
+              "76460-wall-shelf-plate-tower.stl": 1,
+              "76460-wall-shelf-plate-hourglass.stl": 1,
+              "76460-wall-shelf-plate-cat-draco.stl": 1,
+              "76460-wall-shelf-plate-stool-hermione.stl": 1,
+              "76460-wall-shelf-plate-mcgonagall.stl": 1
+            }
+          ]
+        }
+      }
+    ]
+  },
+  "lego/76460/travel-case/76460-travel-case-A1-mini.3mf": {
+    "guide": "lego/76460/travel-case/README.md",
+    "statements": [
+      {
+        "quote": "It is set up for the Bambu Lab A1 mini with a 0.4 mm nozzle, 0.2 mm layers, 3 walls, 15% infill, PLA and no supports.",
+        "expect": {
+          "printer": "Bambu Lab A1 mini",
+          "nozzle_mm": 0.4,
+          "layer_height_mm": 0.2,
+          "walls": 3,
+          "infill": "15%",
+          "filament": "PLA",
+          "supports": false
+        }
+      },
+      {
+        "quote": "- **Plate 1** has the tray: about 3 h 29 min and 162 g. - **Plate 2** has the lid: about 1 h 30 min and 65 g.",
+        "expect": {
+          "plates": [
+            {
+              "76460-travel-case-tray.stl": 1
+            },
+            {
+              "76460-travel-case-lid.stl": 1
+            }
+          ]
+        }
+      }
+    ]
+  },
+  "lego/76460/travel-case/76460-travel-case-A1.3mf": {
+    "guide": "lego/76460/travel-case/README.md",
+    "statements": [
+      {
+        "quote": "It is set up for the Bambu Lab A1 with a 0.4 mm nozzle, 0.2 mm layers, 3 walls, 15% infill, PLA and no supports.",
+        "expect": {
+          "printer": "Bambu Lab A1",
+          "nozzle_mm": 0.4,
+          "layer_height_mm": 0.2,
+          "walls": 3,
+          "infill": "15%",
+          "filament": "PLA",
+          "supports": false
+        }
+      },
+      {
+        "quote": "The tray is on plate 1 (about 3 h 33 min, 162 g) and the lid on plate 2",
+        "expect": {
+          "plates": [
+            {
+              "76460-travel-case-tray.stl": 1
+            },
+            {
+              "76460-travel-case-lid.stl": 1
+            }
+          ]
+        }
+      }
+    ]
   }
 }
