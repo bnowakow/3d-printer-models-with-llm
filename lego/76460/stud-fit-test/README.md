@@ -14,8 +14,8 @@ The mesh is also available as an [STL](76460-stud-fit-test.stl).
 | Dots | Stud diameter | Stool socket diameter |
 | --- | ---: | ---: |
 | 1 | 4.7 mm | 3.5 mm |
-| 2 | 4.8 mm (used now) | 3.6 mm |
-| 3 | 4.9 mm | 3.7 mm (used now) |
+| 2 | 4.8 mm | 3.6 mm |
+| 3 | 4.9 mm (used now) | 3.7 mm (used now) |
 | 4 | 5.0 mm | 3.8 mm |
 
 1. Press a 2 × 2 or larger LEGO plate onto each stud group. Pick the smallest size that holds the plate when you turn the gauge upside down and still lets go without a tool.

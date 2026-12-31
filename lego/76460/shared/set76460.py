@@ -8,7 +8,7 @@ from manifold3d import CrossSection as C, JoinType, Manifold as M, OpType
 from ldraw import part
 
 # ---- fit dimensions to tune after printing stud-fit-test ----
-STUD_D = 4.8          # LEGO nominal 4.8
+STUD_D = 4.9          # tighter printed grip, selected from the included fit gauge
 STUD_H = 1.7          # above the surface the brick rests on
 SOCKET_D = 3.7        # stool legs are 3.2 mm bars
 SOCKET_DEPTH = 2.4
@@ -188,7 +188,7 @@ def check_studs():
         t = t[(t[..., 2].min(1) < 1.4)]
         pts = np.concatenate([np.einsum('ij,njk->nik', w, t).reshape(-1, 3), t.reshape(-1, 3)])
         pts = pts[pts[:, 2] < 1.4]
-        gap = [np.hypot(pts[:, 0]-x, pts[:, 1]-y).min() - 2.4 for x, y in STUDS[kind]]
+        gap = [np.hypot(pts[:, 0]-x, pts[:, 1]-y).min() - STUD_D/2 for x, y in STUDS[kind]]
         print(f'  {kind}: nominal stud to wall gap {min(gap):+.2f} to {max(gap):+.2f} mm')
         assert min(gap) > -.12, kind
 
