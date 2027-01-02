@@ -96,13 +96,28 @@ def unpack(path, names, destination):
 def main():
     p = argparse.ArgumentParser(description=__doc__)
     p.add_argument('--downloads', type=Path, default=Path.home() / 'Downloads')
-    p.add_argument('--models', type=Path, default=HERE / 'models')
+    p.add_argument('--models', type=Path, default=None, help='override the model folder (for tests or custom imports)')
+    p.add_argument('--generation', choices=('legacy', '2027'), default=None,
+                   help='confirmed mounting generation; scans default to legacy')
+    p.add_argument('--archive', action='append', default=[], metavar='ZIP',
+                   help='exact ZIP filename in Downloads; repeat for selected archives')
     p.add_argument('--catalog', type=Path, default=HERE / 'catalog.tsv')
     p.add_argument('--apply', action='store_true', help='unpack the new models')
     args = p.parse_args()
     if not args.downloads.is_dir():
         p.error(f'Downloads folder missing: {args.downloads}')
+    explicit_generation = args.generation is not None
+    custom_models = args.models is not None
+    args.generation = args.generation or 'legacy'
+    if args.generation == '2027' and not args.archive:
+        p.error('2027 imports require --archive ZIP for each confirmed new-generation download')
+    if any(Path(name).name != name or not name.lower().endswith('.zip') for name in args.archive):
+        p.error('--archive requires an exact ZIP filename in Downloads')
     unpacked = args.downloads / 'Play Conveyor'
+    if args.generation == '2027':
+        unpacked = unpacked / '2027'
+    if args.models is None:
+        args.models = HERE / 'models' / args.generation
 
     with args.catalog.open(newline='') as handle:
         rows = [(r[0], r[1]) for r in csv.reader(handle, delimiter='\t') if r]
@@ -110,7 +125,10 @@ def main():
     by_slug = {slug(name): name for name, _ in rows}
 
     found, unknown, problems = {}, [], []
-    for path in args.downloads.glob('*.zip'):
+    candidates = [args.downloads / name for name in args.archive] if args.archive else list(args.downloads.glob('*.zip'))
+    if any(not path.is_file() for path in candidates):
+        p.error('one or more selected ZIPs are missing')
+    for path in candidates:
         urls = origins(path)
         if not from_thangs(urls):
             continue
@@ -149,6 +167,9 @@ def main():
             print(f'NEW      {name}: {path.name}')
             for target in missing:
                 if args.apply:
+                    if not (explicit_generation or custom_models):
+                        print('STOP: specify --generation after verifying mounting compatibility', file=sys.stderr)
+                        return 2
                     unpack(path, contents, target)
                 print(f'         {"unpacked to" if args.apply else "would unpack to"} {target}')
         except (OSError, ValueError, RuntimeError, zipfile.BadZipFile) as error:

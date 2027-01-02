@@ -772,5 +772,68 @@
         }
       }
     ]
+  },
+  "switch-2-case/switch-2-case-A1-mini.3mf": {
+    "guide": "switch-2-case/README.md",
+    "statements": [
+      {
+        "quote": "It is set up for the Bambu Lab A1 mini with a 0.4 mm nozzle, 0.2 mm layers, 3 walls, 10% gyroid infill, PLA and no supports.",
+        "expect": {
+          "printer": "Bambu Lab A1 mini",
+          "nozzle_mm": 0.4,
+          "layer_height_mm": 0.2,
+          "walls": 3,
+          "infill": "10%",
+          "infill_pattern": "gyroid",
+          "filament": "PLA",
+          "supports": false
+        }
+      },
+      {
+        "quote": "- **Plate 1** has the left half and three joystick covers. - **Plate 2** has the right half with its print-in-place clip.",
+        "expect": {
+          "plates": [
+            {
+              "switch-2-case-half-left.stl": 1,
+              "switch-2-case-joystick-cover.stl": 3
+            },
+            {
+              "switch-2-case-half-right.stl": 1
+            }
+          ]
+        }
+      }
+    ]
+  },
+  "switch-2-case/switch-2-case-screen-only-A1-mini.3mf": {
+    "guide": "switch-2-case/README.md",
+    "statements": [
+      {
+        "quote": "It is set up for the Bambu Lab A1 mini with a 0.4 mm nozzle, 0.2 mm layers, 3 walls, 10% gyroid infill, PLA and no supports.",
+        "expect": {
+          "printer": "Bambu Lab A1 mini",
+          "nozzle_mm": 0.4,
+          "layer_height_mm": 0.2,
+          "walls": 3,
+          "infill": "10%",
+          "infill_pattern": "gyroid",
+          "filament": "PLA",
+          "supports": false
+        }
+      },
+      {
+        "quote": "- **Plate 1** has the lower half with its clip and all three latch tabs. - **Plate 2** has the upper half with its clip and glue tab.",
+        "expect": {
+          "plates": [
+            {
+              "switch-2-case-screen-cover-lower.stl": 1
+            },
+            {
+              "switch-2-case-screen-cover-upper.stl": 1
+            }
+          ]
+        }
+      }
+    ]
   }
 }

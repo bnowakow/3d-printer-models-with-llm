@@ -2,6 +2,7 @@
 """Combine the owned Bambu 3MF source projects, preserving their plates."""
 from __future__ import annotations
 
+import argparse
 import copy
 import math
 import json
@@ -166,13 +167,24 @@ def build_group(sources, output):
 
 
 def main():
+    parser = argparse.ArgumentParser(description=__doc__)
+    parser.add_argument('--generation', choices=('legacy', '2027'), default='legacy')
+    parser.add_argument('--list-only', action='store_true', help='list sources without writing drafts')
+    args = parser.parse_args()
     sources = []
-    for folder in sorted((HERE / 'models').iterdir()):
+    for folder in sorted((HERE / 'models' / args.generation).iterdir()):
         if folder.is_dir():
             sources += [p for p in sorted(folder.glob('*.3mf'))
                         if 'ready to print' in p.name.lower()]
-    if len(sources) < 17:
-        raise SystemExit(f'Expected at least 17 source projects, found {len(sources)}')
+    if args.list_only:
+        print(f'{args.generation}: {len(sources)} ready-to-print source projects')
+        for source in sources:
+            print(source.relative_to(HERE))
+        return
+    if not sources:
+        raise SystemExit(f'No printable projects in generation {args.generation}')
+    if args.generation == 'legacy' and len(sources) < 17:
+        raise SystemExit(f'Expected at least 17 legacy source projects, found {len(sources)}')
     groups = [[]]
     plate_count = 0
     for source in sources:
@@ -185,9 +197,11 @@ def main():
         plate_count += count
     rows = []
     for number, group in enumerate(groups, 1):
-        output = HERE / f'Play Conveyor - Part {number}.3mf'
+        prefix = 'Play Conveyor' if args.generation == 'legacy' else 'Play Conveyor 2027'
+        output = HERE / f'{prefix} - Part {number}.3mf'
         rows += [(output.name, *row) for row in build_group(group, output)]
-    (HERE / 'plate-map.md').write_text('# Play Conveyor plate map\n\n'
+    map_name = 'plate-map.md' if args.generation == 'legacy' else 'plate-map-2027.md'
+    (HERE / map_name).write_text('# Play Conveyor plate map\n\n'
         '| Project | Plate | Name | Source 3MF |\n| --- | ---: | --- | --- |\n' +
         ''.join(f'| `{project}` | {i} | {name} | `{source}` |\n'
                 for project, i, name, source in rows))
